@@ -1,0 +1,137 @@
+
+---
+title: "Publications"
+description: "Peer-reviewed journal articles, working papers, and academic conference presentations by Manzur H. Maswood."
+toc: true
+toc-title: "On this page"
+toc-location: right
+toc-depth: 2
+---
+
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=3SnXWoYAAAAJ) · [ORCID](https://orcid.org/0000-0002-4651-0837)
+
+## Peer-Reviewed Journal Articles
+
+### 2026
+
+::: {.journal-article}
+
+**Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Framing Strategies Used by Fox News to Dismiss Climate Change Over 24 Years**
+
+Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
+
+*Journalism Studies, 27*(11), 1493–1514.
+
+[Article](https://doi.org/10.1080/1461670X.2026.2647270) · [DOI](https://doi.org/10.1080/1461670X.2026.2647270)
+
+:::
+
+## Working Papers
+
+::: {.working-paper}
+
+**Scientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak**
+
+*Lead author*
+
+:::
+
+::: {.working-paper}
+
+**Science as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention**
+
+*Lead author*
+
+:::
+
+## Peer-Reviewed Conference Presentations
+
+### 2026
+
+::: {.conference-paper}
+
+Eom, D., & **Maswood, M.** (2026). Between Panic and Risk: AI Companionship, Media Discourse, and the Governance Consequences of Discursive Misalignment.
+
+*50th Annual Meeting of the Society for Social Studies of Science (4S)*, October 7–10, Toronto, Canada.
+
+Paper presentation
+
+:::
+
+::: {.conference-paper}
+
+**Maswood, M. H.**, & Newman, T. P. (2026). Public Understanding of Science: How Identities and Media Attention Shape Brand Perceptions of Science in a Polarized Landscape.
+
+*109th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC)*, August 5–8, New Orleans, Louisiana.
+
+Refereed poster presentation
+
+:::
+
+::: {.conference-paper}
+
+**Maswood, M. H.** (2026). Polarized Science: How Identities and Media Exposure Shape Brand Concepts of Science.
+
+*Association for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference*, March 6–7, Norman, Oklahoma.
+
+Paper presentation
+
+:::
+
+### 2024
+
+::: {.conference-paper}
+
+**Maswood, M. H.** (2024). What Strategies Media Take to Politicize Science?
+
+*Association for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference*, March 1–2, Norman, Oklahoma.
+
+Paper presentation
+
+:::
+
+### 2023
+
+::: {.conference-paper}
+
+Pei, J., Vu, H. T., **Maswood, M. H.**, & Wu, Y. (2023). Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Strategies Used by Fox News to Dismiss Climate Change in the Last Two Decades.
+
+*73rd Annual Conference of the International Communication Association (ICA)*, May 25–29, Toronto, Canada.
+
+Paper presentation
+
+:::
+
+### 2022
+
+::: {.conference-paper}
+
+**Maswood, M. H.** (2022). “Journalists as Salesmen”: How the Use of Web Analytics Changes the Newsroom Environment in Bangladesh.
+
+*106th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC)*, August 3–6, Detroit, Michigan.
+
+Poster presentation
+
+:::
+
+::: {.conference-paper}
+
+**Maswood, M. H.** (2022). Is There a Relationship Between COVID-19 Vaccine Hesitancy and the Perception of the Development of Vaccines?
+
+*Association for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference*, March 4–5, Norman, Oklahoma.
+
+Paper presentation
+
+:::
+
+### 2020
+
+::: {.conference-paper}
+
+Islam, M. K., Alam, A. S., & **Maswood, M. H.** (2020). What Is Wrong with Bangladesh Coronavirus Task Force Briefings?
+
+*106th Annual Convention of the National Communication Association (NCA)*, October 26–November 17, Indianapolis, Indiana.
+
+Paper presentation
+
+:::

@@ -1,0 +1,206 @@
+
+---
+title: "Teaching"
+description: "Teaching philosophy, instructional experience, research mentorship, and teaching interests in communication and quantitative research methods."
+subtitle: "Developing independent, analytical, and evidence-oriented thinkers"
+toc: true
+toc-title: "On this page"
+toc-location: right
+toc-depth: 2
+---
+
+## Teaching Philosophy
+
+My approach to teaching centers on helping students develop the intellectual confidence and analytical skills necessary to engage critically with information, evaluate evidence, and apply theoretical knowledge to meaningful problems.
+
+My teaching philosophy is grounded in three interconnected pedagogical commitments.
+
+::: {.teaching-pillar}
+
+**Student-Centered Active Learning**
+
+I design learning experiences that encourage students to actively engage with concepts rather than passively receive information. Through collaborative exercises, applied problems, and discussion-based activities, I help students connect theoretical knowledge with real-world communication challenges.
+
+:::
+
+::: {.teaching-pillar}
+
+**Scaffolding Complex Tasks**
+
+I break challenging intellectual and methodological tasks into manageable stages, providing structured guidance and feedback as students develop greater competence and independence. This approach is particularly important when teaching research design, quantitative methods, and analytical writing.
+
+:::
+
+::: {.teaching-pillar}
+
+**Backward Design**
+
+I begin instructional planning by identifying the knowledge and skills students should develop, determining how those learning outcomes can be demonstrated, and designing activities and assessments that support their achievement.
+
+:::
+
+Across these commitments, I seek to create an inclusive and supportive learning environment in which students learn to formulate meaningful questions, critically evaluate evidence, and communicate the reasoning behind their decisions.
+
+In quantitative research instruction, I emphasize not only how to apply a statistical method, but also why a particular measure, research design, or analytical approach is appropriate and what conclusions it can support.
+
+## Teaching Interests
+
+My research background, methodological training, and instructional experience inform my interests in teaching undergraduate and graduate courses across the following areas.
+
+::: {.teaching-interests}
+
+- Political Communication
+- Communication Theory
+- Quantitative Research Methods
+- Survey and Experimental Research
+- Science and Risk Communication
+- Misinformation and Media Literacy
+- Media and Society
+- Strategic Communication
+- Social Media and Digital Communication
+
+:::
+
+## Instructional Experience
+
+My teaching experience spans undergraduate and graduate education at the University of Wisconsin–Madison and the University of Kansas. I have contributed to courses ranging from small, discussion-oriented classes to large undergraduate lectures through instructional delivery, assignment development, research mentorship, assessment, and student advising.
+
+### University of Wisconsin–Madison
+
+::: {.teaching-course}
+
+**LSC 432 — Social Media for the Sciences**
+
+*Teaching Assistant | Fall 2026 | Graduate and undergraduate*
+
+51 students: 5 graduate and 46 undergraduate
+
+Deliver lectures and workshops on social media communication, guide applied communication projects, mentor graduate and honors undergraduate research papers, and provide individualized feedback on assignments.
+
+:::
+
+::: {.teaching-course}
+
+**LSC 625 — Risk Communication**
+
+*Teaching Assistant | Spring 2026 | Graduate and undergraduate*
+
+28 students: 10 graduate and 18 undergraduate
+
+Guided student research projects, supported the application of risk communication concepts, evaluated assignments, and provided individual feedback and research guidance.
+
+:::
+
+::: {.teaching-course}
+
+**LSC 450 — Documentary Photography for the Sciences**
+
+*Teaching Assistant | Fall 2025 | Graduate and undergraduate*
+
+44 students: 5 graduate and 39 undergraduate
+
+Facilitated discussion sections, developed instructional materials, evaluated coursework, and supported students in visual communication assignments.
+
+:::
+
+::: {.teaching-course}
+
+**LSC 250 — Research Methods in the Communication Industry**
+
+*Teaching Assistant | Spring 2025 | Undergraduate*
+
+85 students
+
+Delivered lectures on research methodology and data analysis, guided student research projects, assessed coursework and examinations, and supported students in applying empirical research methods to communication problems.
+
+:::
+
+::: {.teaching-course}
+
+**LSC 270 — Marketing Communication for the Sciences**
+
+*Teaching Assistant | Fall 2024 | Undergraduate*
+
+68 students
+
+Guided applied marketing communication projects, evaluated assignments, and provided feedback on students' strategic communication decisions.
+
+:::
+
+### University of Kansas
+
+::: {.teaching-course}
+
+**JMC 420 — Strategic Communication II: Principles of Advertising and Public Relations**
+
+*Teaching Assistant | Spring 2023 | Undergraduate*
+
+41 students
+
+Supported applied strategic communication projects, facilitated classroom activities, and evaluated student work.
+
+:::
+
+::: {.teaching-course}
+
+**JMC 320 — Strategic Communication I: Introduction to Strategic Communication**
+
+*Teaching Assistant | Spring 2023 | Undergraduate*
+
+138 students
+
+Assessed student projects, supported classroom instruction and examinations, and coordinated research participation activities.
+
+:::
+
+::: {.teaching-course}
+
+**JMC 618 — First Amendment and Media**
+
+*Teaching Assistant | Fall 2022 | Undergraduate*
+
+96 students
+
+Evaluated coursework and class projects.
+
+:::
+
+::: {.teaching-course}
+
+**JMC 101 — Media and Society**
+
+*Teaching Assistant | Fall 2021, Spring 2022, and Fall 2022 | Undergraduate*
+
+Class enrollments ranging from 139 to 428 students
+
+Supported large-enrollment instruction through assessment, examination administration, and individualized assignment guidance.
+
+:::
+
+## Student Research Mentorship
+
+An important component of my teaching is guiding students through the process of developing research questions, selecting appropriate evidence, conducting systematic analyses, and communicating their findings.
+
+My instructional mentorship includes:
+
+- Guiding undergraduate research projects in communication research methods and risk communication.
+- Mentoring graduate and honors undergraduate students in developing independent research papers.
+- Helping students translate broad research interests into specific, empirically answerable research questions.
+- Providing feedback on research design, measurement, analytical approaches, and interpretation of findings.
+- Supporting students in developing academic writing and evidence-based argumentation skills.
+
+I view research mentorship as an opportunity to help students develop intellectual independence rather than simply complete individual assignments.
+
+## Instructional Development
+
+I develop instructional materials and learning activities that connect communication theory, methodological reasoning, and practical application.
+
+My instructional development experience includes:
+
+- Lectures and instructional materials on communication research methods and data analysis.
+- Workshops connecting social media communication theory with applied content development.
+- Structured research paper guidelines for graduate and honors undergraduate students.
+- Discussion activities examining misinformation, emerging technologies, and the implications of artificial intelligence for communication.
+- Assessment rubrics and structured feedback for applied communication projects.
+
+My broader goal as an educator is to help students become thoughtful communication professionals, independent researchers, and critical consumers of information.

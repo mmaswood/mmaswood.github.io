@@ -1,0 +1,73 @@
+
+---
+title: "Manzur H. Maswood"
+description: "Academic website of Manzur H. Maswood, PhD researcher in political communication and science communication at the University of Wisconsin–Madison."
+subtitle: |
+  PhD Researcher in Mass Communications\
+  **University of Wisconsin–Madison**
+
+image: images/portrait.png
+
+page-layout: full
+grid:
+  body-width: 1100px
+
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 16em
+  image-alt: "Professional portrait of Manzur H. Maswood"
+
+  links:
+    - icon: mortarboard
+      text: Google Scholar
+      href: "https://scholar.google.com/citations?hl=en&user=3SnXWoYAAAAJ"
+
+    - icon: person-vcard
+      text: ORCID
+      href: "https://orcid.org/0000-0002-4651-0837"
+
+    - icon: file-earmark-pdf
+      text: CV
+      href: cv.qmd
+
+    - icon: envelope
+      text: Email
+      href: "mailto:maswood@wisc.edu"
+---
+
+
+
+## About
+
+I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges political communication and science communication to explain how social positions, cultural grievances, and communication processes shape public responses to institutions.
+
+I examine how people understand and evaluate institutional authority, why they view its exercise as legitimate or illegitimate, and how they support, engage with, or challenge institutions through their attitudes and behaviors.
+
+## Research Agenda
+
+My research program encompasses three interconnected dimensions:
+
+::: {.research-pillar}
+**Social Divisions**
+
+How social positions, political identities, cultural grievances, and status differences shape public orientations toward scientific, political, and other institutions.
+:::
+
+::: {.research-pillar}
+**Institutional Authority**
+
+How publics recognize, accept, or challenge the power and expertise of institutions to guide knowledge and collective decisions.
+:::
+
+::: {.research-pillar}
+**Institutional Legitimacy**
+
+Why publics regard institutions and their exercise of authority as appropriate, justified, or deserving of acceptance.
+:::
+
+Across these areas, I investigate explanations beyond partisanship alone, focusing on the social, cultural, psychological, and communicative processes that shape polarization, institutional attitudes, and public engagement.
+
+## Methodological Expertise
+
+My methodological expertise spans quantitative social science research, including surveys, experiments, psychometric scale development, and structural equation modeling. I am particularly interested in developing rigorous measures of complex social and political phenomena.

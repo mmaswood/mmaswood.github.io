@@ -1,0 +1,61 @@
+
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - research.qmd
+    - publications.qmd
+    - teaching.qmd
+    - cv.qmd
+  resources:
+    - "files/Manzur_Maswood_CV.pdf"
+    - "images/favicon.png"
+    - "images/portrait.png"
+
+website:
+  title: "Manzur H. Maswood"
+
+  description: "PhD researcher at the University of Wisconsin–Madison studying political communication, social divisions, institutional authority, and institutional legitimacy."
+
+  site-url: "https://mmaswood.github.io"
+
+  favicon: images/favicon.png
+
+  image: images/portrait.jpg
+  image-alt: "Manzur H. Maswood"
+
+  open-graph: true
+
+  twitter-card:
+    card-style: summary
+
+  navbar:
+    background: white
+    foreground: "#243447"
+    search: false
+    pinned: true
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+
+  page-footer:
+    center: "© 2026 Manzur H. Maswood"
+    border: true
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    lang: en
+    hide-description: true

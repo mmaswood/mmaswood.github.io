@@ -1,0 +1,209 @@
+
+---
+title: "Research"
+description: "Research on political communication, cultural grievances, social divisions, institutional authority, science populism, and public perceptions of science and technology."
+subtitle: "The social and communicative foundations of public responses to institutions"
+toc: true
+toc-title: "On this page"
+toc-location: right
+toc-depth: 2
+---
+
+## Research Program
+
+My research examines how social and cultural differences shape political attitudes, institutional evaluations, and public behavior, particularly through their interactions with political, media, and institutional communication.
+
+Bridging political communication and science communication, I seek to explain how social divisions become consequential for political polarization, the acceptance and contestation of institutional authority, and public engagement with science.
+
+My research program develops across three interconnected areas.
+
+::: {.research-area}
+
+### 1. Political Communication
+
+**Social Divisions, Cultural Backlash, and Democratic Participation**
+
+This area examines the social and cultural foundations of political attitudes, polarization, and civic behavior.
+
+I am particularly interested in the diploma divide, socioeconomic inequalities, perceived status threats, and cultural backlash. I investigate how objective and subjective social positions give rise to political grievances, resentment toward elites, and divergent evaluations of institutions.
+
+A central communication component concerns how political elites, news media, and other communicators activate, reinforce, or challenge these grievances, and how these processes influence political polarization and participation.
+
+:::
+
+::: {.research-area}
+
+### 2. Legitimacy of Scientific Authority
+
+**Social Grievances, Populism, and Institutional Communication**
+
+This area investigates why publics recognize, accept, question, or challenge scientific authority.
+
+I examine how social inequalities, cultural grievances, political identities, and legitimacy-questioning orientations—including science-related populism, anti-intellectualism, and Do Your Own Research (DYOR)—shape public responses to scientific expertise and institutions.
+
+A central theoretical interest is distinguishing trust in science from the perceived legitimacy of scientific authority. I investigate not only whether publics consider scientific institutions trustworthy, but also whether they recognize these institutions as appropriately entitled to exercise epistemic authority and inform collective decisions.
+
+I also examine how political elites, media organizations, and scientific institutions communicate, construct, defend, or contest scientific authority, and how these processes shape policy support, acceptance of scientific recommendations, and public behavior.
+
+:::
+
+::: {.research-area}
+
+### 3. Science as a Brand
+
+**Public Perceptions, Engagement, and Emerging Technologies**
+
+This area examines the meanings people attach to science and technology beyond conventional measures of trust, knowledge, and attitudes.
+
+My Science Brand framework conceptualizes public perceptions across three dimensions:
+
+- **Functional meanings:** The perceived usefulness, benefits, and problem-solving capacity of science and technology.
+- **Experiential meanings:** The feelings and experiences associated with science and technology.
+- **Symbolic meanings:** The identities, values, and social meanings that science and technology represent.
+
+I investigate how these perceptions differ across social and political groups, how they are shaped by communication environments, and how they relate to public engagement and expectations of scientific solutions.
+
+I extend this framework to contested scientific issues and emerging technologies, including vaccination, climate change, human gene editing, human brain organoids, and artificial intelligence.
+
+:::
+
+## Dissertation Research
+
+::: {.dissertation-summary}
+
+### Social Grievances, Elite Messaging, and Populist Challenges to Scientific Authority
+
+My dissertation investigates how material disadvantage and perceived cultural displacement become connected to populist challenges to scientific authority in the United States.
+
+The central question is how social grievances become specifically directed toward scientific elites and institutions rather than remaining expressions of generalized dissatisfaction.
+
+I conceptualize material and cultural grievances as distinguishable but potentially overlapping pathways to challenges against scientific authority, examining communication as a mechanism that connects these grievances to contested claims about who should define valid knowledge and exercise authority over science.
+
+The proposed dissertation integrates three complementary empirical studies:
+
+- **Study 1 — Public attitudes:** Examining the social and cultural antecedents of science-related populism through survey research.
+- **Study 2 — Elite communication:** Investigating how political messages connect social grievances to challenges against scientific institutions.
+- **Study 3 — Public responses:** Experimentally examining how grievance-based messages influence evaluations of scientific authority.
+
+:::
+
+## Current Research Projects
+
+
+::: {.research-project}
+
+### Elite Messaging, Social Grievances, and Public Attitudes Toward Science and Technology
+
+*Evidence from a two-wave panel study surrounding the 2026 U.S. midterm elections*
+
+Extending an ongoing investigation of elite communication in U.S. election campaigns, this collaborative project examines how exposure to political messaging shapes economic and cultural grievances, public attitudes toward science, and support for emerging technological infrastructure.
+
+Drawing on a two-wave panel survey conducted in Ohio, Virginia, and Wisconsin, the project investigates how campaign communication relates to changes in public attitudes over time, with particular attention to science-related policy preferences, support for local AI data centers, perceptions of community influence in development decisions, and attributions of responsibility.
+
+**Research design:** Longitudinal panel survey and campaign message content analysis
+
+**Role:** Collaborative researcher
+
+**Status:** Ongoing
+
+:::
+
+::: {.research-project}
+
+### Candidate Positioning in an Age of Populist Conflict
+
+*Elite alignment with science in U.S. campaigns*
+
+Investigating how political candidates position themselves toward science and scientific institutions through electoral communication.
+
+**Role:** Lead author
+
+:::
+
+::: {.research-project}
+
+### Measuring Inequality-Based Science Mistrust
+
+*Psychometric validation and identity-based comparisons*
+
+Developing and validating a measure of science mistrust grounded in perceptions of social inequality and identity-based experiences.
+
+**Role:** Lead author
+
+:::
+
+::: {.research-project}
+
+### Dismal Science?
+
+*How conservative media question the legitimacy of scientific authority*
+
+Examining how conservative media construct and communicate challenges to scientific expertise and institutional legitimacy.
+
+**Role:** Lead author
+
+:::
+
+::: {.research-project}
+
+### Forms of Public Engagement with Science
+
+Examining how science interest, political interest, news attention, trust in science, and political identification relate to different forms of public engagement with science.
+
+**Role:** Lead author
+
+:::
+
+::: {.research-project}
+
+### Expecting Solutions from Science
+
+*Functional, experiential, and symbolic perceptions of science and environmental problem-solving*
+
+Investigating how different meanings attached to science relate to public expectations of scientific solutions to environmental problems.
+
+**Role:** Lead author
+
+:::
+
+::: {.research-project}
+
+### Constructing the Science Brand
+
+*Media representations of CRISPR and human brain organoids*
+
+Examining how media representations communicate functional, experiential, and symbolic meanings of emerging scientific technologies.
+
+**Role:** Lead author
+
+:::
+
+For completed studies and manuscripts in development, see my [Publications](publications.qmd) page.
+
+## Methodological Approach
+
+My research draws on political communication, science communication, political psychology, and social identity theories.
+
+Methodologically, I specialize in quantitative social science research, with particular interests in:
+
+- Survey research and longitudinal panel designs
+- Experimental research
+- Quantitative content analysis
+- Psychometric scale development and validation
+- Exploratory and confirmatory factor analysis
+- Structural equation modeling and latent variable analysis
+- Multivariate statistical modeling
+
+A central methodological commitment is developing theoretically grounded measures that distinguish conceptually related but empirically distinct social and political orientations.
+
+## Research Funding and Collaborations
+
+Much of my research is conducted through collaborative, multi-investigator projects examining the political and ideological dimensions of science.
+
+As a researcher on faculty-led teams, I have contributed to grant-funded projects supported by:
+
+- U.S. National Science Foundation (NSF)
+- U.S. Department of Agriculture (USDA)
+- Kavli Foundation
+
+I have also secured competitive student research funding, including an award from the Elections Research Center at the University of Wisconsin–Madison.
