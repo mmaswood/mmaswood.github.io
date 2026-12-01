@@ -1,6 +1,8 @@
 
 ---
 title: "Manzur H. Maswood"
+aliases:
+  - "/home/index.html"
 description: "Academic website of Manzur H. Maswood, PhD researcher in political communication and science communication at the University of Wisconsin–Madison."
 subtitle: |
   PhD Researcher in Mass Communications\

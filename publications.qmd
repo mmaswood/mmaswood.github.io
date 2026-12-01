@@ -1,6 +1,8 @@
 
 ---
 title: "Publications"
+aliases:
+  - "/publications/index.html"
 description: "Peer-reviewed journal articles, working papers, and academic conference presentations by Manzur H. Maswood."
 toc: true
 toc-title: "On this page"

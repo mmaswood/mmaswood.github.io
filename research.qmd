@@ -1,6 +1,8 @@
 
 ---
 title: "Research"
+aliases:
+  - "/research/index.html"
 description: "Research on political communication, cultural grievances, social divisions, institutional authority, science populism, and public perceptions of science and technology."
 subtitle: "The social and communicative foundations of public responses to institutions"
 toc: true

@@ -1,6 +1,8 @@
 
 ---
 title: "Teaching"
+aliases:
+  - "/teaching/index.html"
 description: "Teaching philosophy, instructional experience, research mentorship, and teaching interests in communication and quantitative research methods."
 subtitle: "Developing independent, analytical, and evidence-oriented thinkers"
 toc: true

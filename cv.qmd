@@ -1,6 +1,8 @@
 
 ---
 title: "Curriculum Vitae"
+aliases:
+  - "/cv/index.html"
 description: "Academic curriculum vitae of Manzur H. Maswood, including education, research, publications, teaching, and professional experience."
 toc: false
 page-layout: full
