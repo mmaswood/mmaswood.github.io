@@ -42,33 +42,35 @@ about:
 
 ## About
 
-I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges political communication and science communication to explain how social positions, cultural grievances, and communication processes shape public responses to institutions.
+I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication to explain how social positions, cultural grievances, and communication processes shape public responses to institutions, policies, and expertise.
 
-I examine how people understand and evaluate institutional authority, why they view its exercise as legitimate or illegitimate, and how they support, engage with, or challenge institutions through their attitudes and behaviors.
+Although much of my current research focuses on science-related institutions and issues, my broader interests extend to political authority and civic behavior. I investigate why people, including those who share partisan identities, differ in their political involvement, institutional evaluations, and attitudes and behaviors toward policies.
+
+I am particularly interested in how social positions and economic and cultural grievances contribute to the development of anti-establishment and legitimacy-questioning orientations toward institutions, and how elite communication may activate or reinforce these grievances. 
 
 ## Research Agenda
 
-My research program encompasses three interconnected dimensions:
+Three interconnected themes organize my research program:
 
 ::: {.research-pillar}
 **Social Divisions**
 
-How social positions, political identities, cultural grievances, and status differences shape public orientations toward scientific, political, and other institutions.
+How social positions, political identities and involvement, cultural grievances, and status differences shape public orientations toward institutions, policies, and political participation.
 :::
 
 ::: {.research-pillar}
-**Institutional Authority**
+**Institutional Authority & Legitimacy**
 
-How publics recognize, accept, or challenge the power and expertise of institutions to guide knowledge and collective decisions.
+How publics recognize, accept, or challenge the authority of scientific and political institutions in matters of expertise and collective decision-making, and why they regard that authority and its exercise as appropriate, justified, or deserving of acceptance.
 :::
 
 ::: {.research-pillar}
-**Institutional Legitimacy**
+**Science Perceptions & Engagement**
 
-Why publics regard institutions and their exercise of authority as appropriate, justified, or deserving of acceptance.
+How people perceive, experience, and engage with science beyond conventional measures of scientific knowledge and trust. I examine the functional, experiential, and symbolic meanings people attach to science, and how these perceptions may explain differences in engagement, attitudes, and behavior—even among individuals with similar levels of scientific knowledge or trust in science.
 :::
 
-Across these areas, I investigate explanations beyond partisanship alone, focusing on the social, cultural, psychological, and communicative processes that shape polarization, institutional attitudes, and public engagement.
+Across these themes, I seek explanations that go beyond partisan identity by investigating the social, cultural, psychological, and communicative processes shaping public attitudes and behavior. 
 
 ## Methodological Expertise
 
