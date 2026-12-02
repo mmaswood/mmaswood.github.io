@@ -51,15 +51,14 @@ My research background, methodological training, and instructional experience in
 
 ::: {.teaching-interests}
 
+- Science Communication
 - Political Communication
-- Communication Theory
-- Quantitative Research Methods
+- Quantitative Research Methods 
 - Survey and Experimental Research
-- Science and Risk Communication
-- Misinformation and Media Literacy
-- Media and Society
+- Risk Communication
 - Strategic Communication
-- Social Media and Digital Communication
+- Social Media and Digital Communication 
+- Misinformation and Media Literacy
 
 :::
 
