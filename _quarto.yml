@@ -12,6 +12,7 @@ project:
     - "files/Manzur_Maswood_CV.pdf"
     - "images/favicon.png"
     - "images/portrait.png"
+    - "CNAME"
 
 website:
   title: "Manzur H. Maswood"
