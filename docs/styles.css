@@ -705,3 +705,16 @@ button:focus-visible {
 .nav-footer-center p {
   color: #595959 !important;
 }
+
+/* Reserve space for the portrait during loading */
+.quarto-about-trestles .about-image {
+  aspect-ratio: 1 / 1;
+  height: auto;
+}
+
+/* Prevent layout shifts while the portrait loads */
+.quarto-about-trestles .about-image {
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+}
