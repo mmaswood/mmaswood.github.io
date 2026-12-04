@@ -718,3 +718,12 @@ button:focus-visible {
   height: auto;
   object-fit: cover;
 }
+
+/* Reduce spacing between affiliation and profile links */
+.quarto-about-trestles .about-entity #title-block-header {
+  margin-bottom: 0.5rem !important;
+}
+
+.quarto-about-trestles .about-entity .about-links {
+  margin-top: 0.5rem !important;
+}
