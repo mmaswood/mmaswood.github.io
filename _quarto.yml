@@ -16,6 +16,9 @@ project:
     - "CNAME"
 
 website:
+
+  search: false
+  
   title: "Manzur H. Maswood"
 
   description: "PhD researcher at the University of Wisconsin–Madison studying political communication, social divisions, institutional authority, and institutional legitimacy."
