@@ -9,6 +9,7 @@ subtitle: |
   **University of Wisconsin–Madison**
 
 image: images/portrait.png
+include-in-header: structured-data.html
 
 page-layout: full
 grid:
