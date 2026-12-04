@@ -24,14 +24,20 @@ about:
     - icon: mortarboard
       text: Google Scholar
       href: "https://scholar.google.com/citations?user=3SnXWoYAAAAJ"
+      target: "_blank"
+      rel: "noopener"
 
     - icon: person-vcard
       text: ORCID
       href: "https://orcid.org/0000-0002-4651-0837"
+      target: "_blank"
+      rel: "noopener"
 
     - icon: linkedin
       text: LinkedIn
       href: "https://www.linkedin.com/in/manzur-maswood/"
+      target: "_blank"
+      rel: "noopener"
 
     - icon: file-earmark-pdf
       text: CV
