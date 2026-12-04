@@ -112,7 +112,7 @@ p {
   margin-right: auto;
 }
 
-/* Desktop column layout: approximately 35% profile / 65% content */
+/* Desktop column layout */
 
 @media (min-width: 992px) {
 
@@ -133,17 +133,16 @@ p {
     max-width: none;
     min-width: 0;
     margin: 0;
-    padding: 0 1rem 0 0;
+    padding: 0 0.5rem 0 2rem;
     border-right: none;
   }
 
   div.quarto-about-trestles > .about-contents {
-    box-sizing: border-box;
     width: 100%;
     max-width: none;
     min-width: 0;
     margin: 0;
-    padding: 0 0 0 1.5rem;
+    padding: 0 0 0 1.75rem;
     border-left: 1px solid #dce1e6;
   }
 
