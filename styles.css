@@ -698,3 +698,10 @@ button:focus-visible {
   outline: 2px solid #285781;
   outline-offset: 3px;
 }
+/* Accessibility: improve footer text contrast */
+.nav-footer,
+.nav-footer p,
+.nav-footer-center,
+.nav-footer-center p {
+  color: #595959 !important;
+}

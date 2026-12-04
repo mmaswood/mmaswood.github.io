@@ -57,7 +57,9 @@ format:
   html:
     theme: cosmo
     css: styles.css
-    include-after-body: analytics.html
+    include-after-body:
+      - analytics.html
+      - accessibility.html
     toc: false
     smooth-scroll: true
     lang: en

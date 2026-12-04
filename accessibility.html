@@ -1,0 +1,5 @@
+<!-- Accessibility correction for Quarto navigation -->
+<script>
+  document.querySelectorAll('button.navbar-toggler[role="menu"]')
+    .forEach(button => button.removeAttribute('role'));
+</script>

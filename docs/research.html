@@ -304,6 +304,11 @@ ul.task-list li input[type="checkbox"] {
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;d023429c29c6450c896baacf0246b57c&quot;}">
 </script>
 <!-- End Cloudflare Web Analytics -->
+<!-- Accessibility correction for Quarto navigation -->
+<script>
+  document.querySelectorAll('button.navbar-toggler[role="menu"]')
+    .forEach(button => button.removeAttribute('role'));
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
