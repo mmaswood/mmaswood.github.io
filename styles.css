@@ -1,3 +1,6 @@
+/* Academic website — styles.css
+   Desktop profile layout, page styling, mobile responsiveness,
+   accessibility and portrait layout stability. */
 
 /* Website typography */
 
@@ -14,16 +17,6 @@ body {
 
 h1, h2, h3 {
   color: #243447;
-  font-weight: 600;
-}
-
-/* Navigation bar */
-
-.navbar {
-  border-bottom: 1px solid #e5e5e5;
-}
-
-.navbar-title {
   font-weight: 600;
 }
 
@@ -46,13 +39,15 @@ a:hover {
 
 .nav-footer {
   font-size: 13px;
-  color: #777777;
+  color: #595959;
 }
 
-/* Academic profile layout */
-
-.quarto-about-trestles {
-  padding-top: 2rem;
+/* Accessibility: improve footer text contrast */
+.nav-footer,
+.nav-footer p,
+.nav-footer-center,
+.nav-footer-center p {
+  color: #595959 !important;
 }
 
 /* Section headings */
@@ -70,7 +65,6 @@ p {
   margin-bottom: 1.1rem;
 }
 
-
 /* Academic position and institutional affiliation */
 
 .subtitle {
@@ -84,7 +78,6 @@ p {
   font-weight: 600;
   color: #243447;
 }
-
 
 /* Research agenda dimensions */
 
@@ -109,37 +102,43 @@ p {
   font-size: 1.05rem;
 }
 
-
-/* Wider academic homepage */
+/* Academic homepage layout */
 
 .quarto-about-trestles {
+  padding-top: 2rem;
   width: 100%;
   max-width: 1100px;
   margin-left: auto;
   margin-right: auto;
 }
 
-/* Desktop column layout */
+/* Desktop column layout: approximately 35% profile / 65% content */
 
 @media (min-width: 992px) {
 
-  .quarto-about-trestles {
+  div.quarto-about-trestles {
     display: grid;
-    grid-template-columns: 350px minmax(0, 1fr);
+    grid-template-columns: minmax(340px, 35%) minmax(0, 1fr);
     column-gap: 0;
     align-items: start;
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
   }
 
-  .quarto-about-trestles .about-entity {
+  div.quarto-about-trestles > .about-entity {
+    box-sizing: border-box;
     width: 100%;
     max-width: none;
     min-width: 0;
     margin: 0;
-    padding: 0 1.25rem 0 0;
+    padding: 0 1rem 0 0;
     border-right: none;
   }
 
-  .quarto-about-trestles .about-contents {
+  div.quarto-about-trestles > .about-contents {
+    box-sizing: border-box;
     width: 100%;
     max-width: none;
     min-width: 0;
@@ -163,7 +162,6 @@ p {
   line-height: 1.7;
 }
 
-
 /* Academic profile links */
 
 .quarto-about-trestles .about-links {
@@ -172,7 +170,7 @@ p {
   gap: 8px;
   width: 100%;
   max-width: 300px;
-  margin: 1.5rem auto 0;
+  margin: 0.5rem auto 0;
 }
 
 /* Individual profile link */
@@ -210,10 +208,10 @@ p {
   font-size: 0.95rem;
 }
 
-
 /* Main website navigation */
 
 .navbar {
+  border-bottom: 1px solid #e5e5e5;
   padding-top: 0.85rem;
   padding-bottom: 0.85rem;
 }
@@ -258,7 +256,6 @@ p {
   margin-right: auto;
   width: 100%;
 }
-
 
 /* ==========================
    RESEARCH PAGE
@@ -344,7 +341,6 @@ p {
   font-weight: 500;
 }
 
-
 /* ==========================
    PUBLICATIONS PAGE
    ========================== */
@@ -421,7 +417,6 @@ p {
   color: #596574;
   margin-bottom: 0;
 }
-
 
 /* ==========================
    TEACHING PAGE
@@ -507,7 +502,6 @@ p {
 .teaching-course p:last-child {
   margin-bottom: 0;
 }
-
 
 /* ==========================
    CURRICULUM VITAE PAGE
@@ -608,7 +602,6 @@ p {
 
 }
 
-
 /* ==========================
    MOBILE RESPONSIVENESS
    ========================== */
@@ -697,19 +690,6 @@ a:focus-visible,
 button:focus-visible {
   outline: 2px solid #285781;
   outline-offset: 3px;
-}
-/* Accessibility: improve footer text contrast */
-.nav-footer,
-.nav-footer p,
-.nav-footer-center,
-.nav-footer-center p {
-  color: #595959 !important;
-}
-
-/* Reserve space for the portrait during loading */
-.quarto-about-trestles .about-image {
-  aspect-ratio: 1 / 1;
-  height: auto;
 }
 
 /* Prevent layout shifts while the portrait loads */
