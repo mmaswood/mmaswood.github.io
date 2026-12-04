@@ -49,3 +49,5 @@ rsconnect/
 
 /.quarto/
 **/*.quarto_ipynb
+
+.DS_Store
