@@ -11,8 +11,8 @@ project:
     - 404.qmd
   resources:
     - "files/Manzur_Maswood_CV.pdf"
-    - "images/favicon.png"
-    - "images/portrait.png"
+    - "images/favicon.jpg"
+    - "images/portrait.jpg"
     - "CNAME"
 
 website:

@@ -8,7 +8,7 @@ subtitle: |
   PhD Researcher in Mass Communications\
   **University of Wisconsin–Madison**
 
-image: images/portrait.png
+image: images/portrait.jpg
 include-in-header: structured-data.html
 
 page-layout: full
