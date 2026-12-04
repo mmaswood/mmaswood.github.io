@@ -8,6 +8,7 @@ project:
     - publications.qmd
     - teaching.qmd
     - cv.qmd
+    - 404.qmd
   resources:
     - "files/Manzur_Maswood_CV.pdf"
     - "images/favicon.png"
