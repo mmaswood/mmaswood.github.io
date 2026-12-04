@@ -20,19 +20,22 @@ about:
   image-shape: rounded
   image-width: 16em
   image-alt: "Professional portrait of Manzur H. Maswood"
-
   links:
     - icon: mortarboard
       text: Google Scholar
-      href: "https://scholar.google.com/citations?hl=en&user=3SnXWoYAAAAJ"
+      href: "https://scholar.google.com/citations?user=3SnXWoYAAAAJ"
 
     - icon: person-vcard
       text: ORCID
       href: "https://orcid.org/0000-0002-4651-0837"
 
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/manzur-maswood/"
+
     - icon: file-earmark-pdf
       text: CV
-      href: cv.qmd
+      href: "/cv.html"
 
     - icon: envelope
       text: Email
@@ -76,3 +79,13 @@ Across these themes, I seek explanations that go beyond partisan identity by inv
 ## Methodological Expertise
 
 My methodological expertise spans quantitative social science research, including surveys, experiments, psychometric scale development, and structural equation modeling. I am particularly interested in developing rigorous measures of complex social and political phenomena.
+
+## Contact
+
+**Department of Life Sciences Communication**  
+University of Wisconsin–Madison  
+Hiram Smith Hall  
+1545 Observatory Drive  
+Madison, WI 53706, USA  
+
+**Email:** [maswood@wisc.edu](mailto:maswood@wisc.edu)
