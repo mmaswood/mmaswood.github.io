@@ -29,11 +29,98 @@ Hiram Smith Hall, 1545 Observatory Drive, Madison, WI 53706\
 }
 </style>
 
-<iframe
+<style>
+#cv-pdf-desktop {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 80vh;
+  border: 0;
+}
+
+#cv-pdf-mobile {
+  display: none;
+}
+
+@media (max-width: 767px), (hover: none) and (pointer: coarse) {
+  #cv-pdf-desktop {
+    display: none;
+  }
+
+  #cv-pdf-mobile {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #cv-pdf-mobile canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    box-sizing: border-box;
+  }
+}
+</style>
+
+<iframe id="cv-pdf-desktop"
   src="files/Manzur_Maswood_CV.pdf#view=FitH"
-  title="Manzur H. Maswood’s curriculum vitae"
-  style="display: block; width: 100%; max-width: 100%; height: 80vh; border: 0;">
+  title="Curriculum vitae">
 </iframe>
+
+<div id="cv-pdf-mobile">
+  Open the full CV using either button above.
+</div>
+
+<script type="module">
+const mobile = matchMedia('(max-width: 767px), (hover: none) and (pointer: coarse)');
+const preview = document.getElementById('cv-pdf-mobile');
+let started = false;
+
+async function loadMobileCV() {
+  if (!mobile.matches || started) return;
+  started = true;
+  preview.textContent = 'Loading CV…';
+
+  const base = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/';
+
+  try {
+    const pdfjs = await import(base + 'legacy/build/pdf.min.mjs');
+    pdfjs.GlobalWorkerOptions.workerSrc = base + 'legacy/build/pdf.worker.min.mjs';
+
+    const loadingTask = pdfjs.getDocument({
+      url: new URL('files/Manzur_Maswood_CV.pdf', document.baseURI).href,
+      wasmUrl: base + 'wasm/',
+      standardFontDataUrl: base + 'standard_fonts/',
+      cMapUrl: base + 'cmaps/'
+    });
+
+    const pdf = await loadingTask.promise;
+    preview.replaceChildren();
+
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const page = await pdf.getPage(n);
+      const viewport = page.getViewport({ scale: 2 });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.ceil(viewport.width);
+      canvas.height = Math.ceil(viewport.height);
+      canvas.setAttribute('role', 'img');
+      canvas.setAttribute('aria-label', `CV page ${n} of ${pdf.numPages}`);
+      await page.render({ canvas, viewport }).promise;
+      preview.appendChild(canvas);
+    }
+
+    await loadingTask.destroy();
+  } catch (error) {
+    preview.textContent = 'Open the full CV using either button above.';
+  }
+}
+
+loadMobileCV();
+mobile.addEventListener('change', loadMobileCV);
+</script>
 ```
 
 ## Education
