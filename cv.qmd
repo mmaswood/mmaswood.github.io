@@ -10,7 +10,7 @@ toc: false
 
 ::: {.cv-contact}
 **Manzur H. Maswood**\
-PhD Student in Mass Communications\
+Ph.D. Student in Mass Communications\
 Department of Life Sciences Communication, University of Wisconsin–Madison\
 Hiram Smith Hall, 1545 Observatory Drive, Madison, WI 53706\
 [maswood@wisc.edu](mailto:maswood@wisc.edu) | [www.maswood.study](https://www.maswood.study/)
@@ -29,11 +29,7 @@ Hiram Smith Hall, 1545 Observatory Drive, Madison, WI 53706\
 
 Doctoral Minor: Quantitative Methods
 
-Dissertation Committee: Michael A. Xenos (chair); Sedona Chinn; Todd P. Newman; Daniel Bolt
-
 **M.S., Journalism and Mass Communications**, University of Kansas, Lawrence, KS · 2023
-
-Advisor: Hong T. Vu
 
 **M.A., English**, The People’s University of Bangladesh, Dhaka, Bangladesh · 2012
 
