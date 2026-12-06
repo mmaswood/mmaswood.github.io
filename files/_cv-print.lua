@@ -50,7 +50,7 @@ local function format_link(link)
   if link.target:match("^https?://doi%.org/") and pandoc.utils.stringify(link) == link.target then
     return pandoc.Link({raw("#article-mark")}, link.target, "Article DOI")
   end
-  if link.target:match("newagebd%.net") then
+  if link.target:match("newagebd%.net") or link.target:match("unb%.com%.bd") then
     local label = pandoc.Inlines({raw("#text(fill: black)[")})
     label:extend(link.content)
     label:insert(raw("]"))

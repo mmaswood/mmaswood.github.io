@@ -17,7 +17,7 @@ filters: [_cv-print.lua]
   paper: "us-letter",
   margin: (x: 51.84pt, top: 54.55pt, bottom: 51.84pt),
   footer-descent: 47%,
-  footer: context align(right, text(size: 7.97pt)[Maswood – #counter(page).display("1 of 1", both: true)]),
+  footer: context align(right, text(size: 7.97pt)[CV – Maswood – #counter(page).display("1 of 1", both: true)]),
 )
 #set text(size: 9.963pt, lang: "en", hyphenate: true)
 #set par(justify: true, leading: 5.1pt, spacing: 7.55pt)
