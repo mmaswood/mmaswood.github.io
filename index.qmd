@@ -3,9 +3,9 @@
 title: "Manzur H. Maswood"
 aliases:
   - "/home/index.html"
-description: "Academic website of Manzur H. Maswood, PhD researcher in political communication and science communication at the University of Wisconsin–Madison."
+description: "Academic website of Manzur H. Maswood, Ph.D. researcher in political communication and science communication at the University of Wisconsin–Madison."
 subtitle: |
-  PhD Researcher in Mass Communications\
+  Ph.D. Researcher in Mass Communications\
   **University of Wisconsin–Madison**
 
 image: images/portrait.jpg
@@ -52,7 +52,7 @@ about:
 
 ## About
 
-I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication. 
+I am a Ph.D. researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication. 
 
 Before entering academia, I spent eight years reporting for [*New Age*](https://www.newagebd.net/), a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science. 
 
