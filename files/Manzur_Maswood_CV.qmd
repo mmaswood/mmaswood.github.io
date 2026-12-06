@@ -49,7 +49,7 @@ filters: [_cv-print.lua]
   {
     set par(spacing: 0pt)
     grid(columns: (1fr, auto), column-gutter: 8pt, align: (left + top, right + top),
-      title, text(hyphenate: false, date))
+    title, text(hyphenate: false, date))
     if rest.pos().len() > 0 {
       v(5.1pt)
       rest.pos().first()
