@@ -9,7 +9,7 @@ Personal academic website for research, publications, teaching, and curriculum v
 
 ## 1. Website architecture
 
-The website is developed locally in RStudio using Quarto. Quarto converts the `.qmd` source files into static HTML in the `docs/` directory. Both source and rendered files are version-controlled in GitHub. GitHub Pages publishes the rendered files from the `main` branch, `/docs` folder. No separate web server or continuously running application is required.
+The website is developed locally in RStudio using Quarto. Quarto converts the `.qmd` source files into static HTML in the `docs/` directory and generates the downloadable CV as a PDF using Typst. Both source and rendered files are version-controlled in GitHub. GitHub Pages publishes the rendered files from the `main` branch, `/docs` folder. No separate web server or continuously running application is required.
 
 Cloudflare manages DNS and the root-domain redirect. The `www` subdomain points directly to GitHub Pages. The website remains online when RStudio, GitHub Desktop, and the local computer are closed.
 
@@ -27,7 +27,7 @@ mmaswood.github.io/
 ├── research.qmd               # Research agenda and projects
 ├── publications.qmd           # Publications
 ├── teaching.qmd               # Teaching
-├── cv.qmd                     # Curriculum vitae page
+├── cv.qmd                     # CV content, PDF preview, and download buttons
 ├── 404.qmd                    # Custom page-not-found page
 ├── styles.css                 # Custom design and accessibility rules
 ├── theme.scss                 # Cosmo theme overrides and system fonts
@@ -40,7 +40,9 @@ mmaswood.github.io/
 │   ├── portrait.png           # Original portrait, if retained locally
 │   └── favicon.png            # Browser icon
 ├── files/
-│   └── Manzur_Maswood_CV.pdf   # Downloadable CV
+│   ├── Manzur_Maswood_CV.qmd   # PDF layout and typography
+│   ├── _cv-print.lua           # Converts CV Markdown into the print layout
+│   └── _fonts/                # Bundled TeX Gyre Pagella fonts and license
 └── docs/                      # Generated website; published by GitHub Pages
     ├── CNAME
     ├── .nojekyll
@@ -54,6 +56,7 @@ mmaswood.github.io/
     ├── sitemap.xml
     ├── images/
     ├── files/
+    │   └── Manzur_Maswood_CV.pdf  # Generated downloadable CV
     └── site_libs/
 ```
 
@@ -84,13 +87,13 @@ mmaswood.github.io/
    ```
 
    Stop the preview when finished using RStudio's Stop button or `quarto::quarto_preview_stop()` in the R Console when available. If the Viewer reports a bad resource ID, stop the preview and render again; restart RStudio if needed.
-3. Render the full website from the R Console:
+3. Render the full website using **Build → Render Website** in RStudio or the R Console command below:
 
    ```r
    quarto::quarto_render()
    ```
 
-4. Resolve any render errors before committing. Verify the affected page, navigation, and images locally.
+4. Resolve any render errors before committing. Verify the affected page, navigation, and images locally. When editing the CV, check both the newly generated PDF and its web preview.
 
 ### Commit and publish
 
@@ -111,8 +114,10 @@ A commit records a version locally; pushing copies it to GitHub. Neither merely 
 | Research projects | `research.qmd` |
 | Publications and links | `publications.qmd` |
 | Teaching information | `teaching.qmd` |
-| CV page | `cv.qmd` |
-| Downloadable CV | `files/Manzur_Maswood_CV.pdf` |
+| CV content and website preview | `cv.qmd` |
+| CV PDF typography, page margins, layout, and footer | `files/Manzur_Maswood_CV.qmd` |
+| CV PDF entry formatting, section handling, and link styles | `files/_cv-print.lua` |
+| Downloadable CV (generated output) | `docs/files/Manzur_Maswood_CV.pdf` |
 | Navigation, theme, and site-wide options | `_quarto.yml` |
 | Typography, spacing, colors, and layout | `styles.css` |
 | Bootstrap theme font settings | `theme.scss` |
@@ -121,16 +126,59 @@ A commit records a version locally; pushing copies it to GitHub. Neither merely 
 
 When changing professional profile URLs, update the visible links in `index.qmd` and the corresponding `sameAs` entries in `structured-data.html`. Keep plain URLs in YAML, not Markdown link syntax; align list items and their properties consistently. Keep contact information limited to public professional details; update it when the office or affiliation changes.
 
-When updating the CV PDF, replace the source PDF using the same filename to preserve existing links, then render and publish. When changing academic status, affiliation, or research themes, review the homepage description and JSON-LD as well as visible text. When adding a new page, add its filename to `project.render` in `_quarto.yml` and update navigation if appropriate.
+When changing academic status, affiliation, or research themes, review the homepage description and JSON-LD as well as visible text. When adding a new page, add its filename to `project.render` in `_quarto.yml` and update navigation if appropriate. CV content updates use the workflow in the next section.
 
-## 5. Configuration that must be preserved
+## 5. Curriculum vitae (CV)
+
+### How the two Quarto files work
+
+The CV has one source for its content and a separate PDF layout. Edit the top-level `cv.qmd` for routine updates, including Education, Journalism Experience, research, publications, teaching, awards, professional affiliations, and references. The PDF layout file `files/Manzur_Maswood_CV.qmd` reads that same content through the Quarto include at its end.
+
+```markdown
+{{< include ../cv.qmd >}}
+```
+
+The Lua filter `files/_cv-print.lua` converts the Markdown sections and dated entries into the two-column PDF layout. The bundled fonts in `files/_fonts/` provide TeX Gyre Pagella for the PDF. Keep the font files and their license in the repository so the layout can be reproduced on another computer.
+
+### Updating the CV content
+
+1. Open the root `cv.qmd` in RStudio and edit the entries. Keep `##` headings for sections and preserve the contact block at the top.
+2. For entries with right-aligned dates, use a middle dot (`·`) between the entry title and its date. Keep a blank line between entries. Use a trailing backslash for an intentional line break within an entry.
+3. Save and select **Build → Render Website** or run `quarto::quarto_render()` in the R Console.
+4. Review `docs/files/Manzur_Maswood_CV.pdf` for content, pagination, wrapping, and links. Preview the website's CV page on desktop and mobile.
+5. Commit the source change and generated outputs in GitHub Desktop, then push.
+
+The generated web page is `docs/cv.html`. The generated PDF is `docs/files/Manzur_Maswood_CV.pdf`, which is available publicly at <https://www.maswood.study/files/Manzur_Maswood_CV.pdf>. The website preview and both buttons reference that PDF. You no longer need to replace a PDF manually in the source `files/` folder.
+
+### PDF design and formatting
+
+The current PDF uses US Letter paper, TeX Gyre Pagella at approximately 10 pt, approximately 12 pt line spacing, a narrow column of small-cap section labels, and a wider column for entries. Dates are aligned to the right, and publications and conference presentations use hanging indents. Journalism Experience follows Education.
+
+- Change the font, margins, spacing, or footer in `files/Manzur_Maswood_CV.qmd`.
+- Change the formatting of entries, section labels handled by the filter, or special treatment of links in `files/_cv-print.lua`.
+- Change section content, dates, wording, and intentional line breaks in `cv.qmd`.
+
+### Desktop and mobile preview
+
+The HTML code block in `cv.qmd` contains the **Download CV (PDF)** and **Open in new tab** buttons, the preview styling, and the responsive viewer. It also hides the duplicate HTML CV text on the website while allowing Quarto to use that content to generate the PDF.
+
+- Desktop uses the browser's embedded PDF viewer (`cv-pdf-desktop`).
+- Mobile uses PDF.js (`cv-pdf-mobile`) to render each page as a canvas scaled to the available width. This resolves the clipping observed in iPhone Safari's embedded PDF viewer. All pages load from the generated PDF, so the preview follows future CV updates automatically.
+- The mobile viewer loads the pinned PDF.js library and its worker from jsDelivr only when needed. The current script references version `6.5.438`. When updating PDF.js, keep the main library and worker on the same version and test the mobile preview again.
+- Both buttons remain available on every device. The full PDF in a separate tab provides selectable text, working document hyperlinks, and the browser's native zoom controls.
+
+### Required render configuration
+
+Keep `cv.qmd` and `files/Manzur_Maswood_CV.qmd` in the `project.render` list of the website's `_quarto.yml`. The PDF is a rendered output, so the old static resource entry `files/Manzur_Maswood_CV.pdf` is no longer needed. Retain the existing resource entries for the other website assets and custom domain.
+
+## 6. Configuration that must be preserved
 
 ### Quarto and GitHub Pages
 
 - Quarto project type: `website`.
 - Output directory: `docs`.
 - Publishing branch: `main`; folder: `/docs`.
-- Keep the explicit render list, including `404.qmd`, and the resource entries for the CV, favicon, optimized portrait, and `CNAME`.
+- Keep the explicit render list, including `404.qmd`, `cv.qmd`, and `files/Manzur_Maswood_CV.qmd`. Keep the resource entries for the favicon, optimized portrait, and `CNAME`.
 - Keep `site-url` set to `https://www.maswood.study`.
 - Keep `.nojekyll` in the published directory; Quarto-generated resources need to be served without Jekyll processing.
 - Both root `CNAME` and generated `docs/CNAME` should contain the single line `www.maswood.study`. Listing the root `CNAME` as a project resource preserves it during rendering.
@@ -184,7 +232,7 @@ The final intended desktop homepage layout (at widths of 992 px and above) uses 
 
 Do not change these records during routine content updates. The root domain is intentionally managed by Cloudflare for redirects while `www` is served directly by GitHub Pages. Preserve the domain ownership verification records and unrelated email DNS records. Avoid removing and re-adding the custom domain merely to troubleshoot a pending DNS check.
 
-## 6. SEO, analytics, and accessibility
+## 7. SEO, analytics, and accessibility
 
 - **Search Console:** The domain property and sitemap were configured. Sitemap URL: <https://www.maswood.study/sitemap.xml>. Use URL Inspection for important new or substantially changed pages; repeated indexing requests are unnecessary.
 - **Legacy URLs:** Preserve existing `aliases:` entries in the `.qmd` headers when updating pages. If changing URLs, verify that old links still reach the intended destination. Quarto aliases are generated HTML redirects, not necessarily server-side HTTP 301 redirects.
@@ -198,7 +246,7 @@ Do not change these records during routine content updates. The root domain is i
 
 The optimized JPEG is 800 × 800 pixels and approximately 92.52 KiB, reduced from an original PNG of approximately 2,109.21 KiB. If replacing the portrait, preserve its square aspect ratio or update the aspect-ratio rule accordingly. Keep the original high-resolution photograph backed up separately. Update image references in `index.qmd`, `_quarto.yml`, and `structured-data.html` together if the filename changes, including the preload link. Do not use a large original as the live homepage image unnecessarily.
 
-## 7. Troubleshooting commands
+## 8. Troubleshooting commands
 
 Run **R code in the R Console** and shell commands in the **RStudio Terminal**. They are not interchangeable.
 
@@ -215,6 +263,10 @@ quarto::quarto_render()
 # Check critical rendered files
 file.exists(file.path("docs", c("index.html", "404.html", "CNAME",
                                "robots.txt", "sitemap.xml", ".nojekyll")))
+
+# Verify the CV page and generated PDF exist after rendering
+file.exists(c("docs/cv.html", "docs/files/Manzur_Maswood_CV.pdf"))
+file.info("docs/files/Manzur_Maswood_CV.pdf")$mtime
 
 # Verify homepage metadata and portrait references
 html <- readLines("docs/index.html", warn = FALSE)
@@ -292,6 +344,9 @@ Expected results:
 | Website updates not visible | Check save, render, commit, push, and deployment in that order. |
 | GitHub Desktop shows no changes | Check that RStudio is editing the same repository, and that the files were saved. |
 | Render fails | Read the first relevant error; check YAML indentation, paths, and missing files. Use `rmarkdown::yaml_front_matter("index.qmd")` to check homepage YAML if the package is installed. |
+| CV PDF is missing or outdated | Check that `files/Manzur_Maswood_CV.qmd` is in `project.render`, its include points to `../cv.qmd`, and the PDF is present in `docs/files/` after a full render. |
+| CV PDF uses an unexpected font | Check the bundled font folder `files/_fonts/` and the `mainfont` and `font-paths` settings in the PDF layout file. |
+| Mobile CV preview is blank, clipped, or displays a fallback message | Confirm the PDF opens using the top buttons, then check the PDF.js script and mobile-specific styles in `cv.qmd`. Render, publish, and reload. If using a content blocker or if the CDN is temporarily unavailable, the direct PDF links provide access. |
 | Viewer: Bad resource ID | Stop the preview, save source files, render again, and restart RStudio if necessary. A Viewer error alone does not establish a failed render. |
 | Google Fonts or search still appears | Check resources actually referenced by the generated homepage; older files in `docs/site_libs/` may not be loaded. |
 | Custom domain not working | Check `docs/CNAME`, GitHub Pages settings, public DNS, and HTTP redirects before changing DNS. |
@@ -299,7 +354,7 @@ Expected results:
 | No analytics data | Check live script inclusion and manual analytics settings; browser blockers may affect reporting. |
 | Unexpected Git conflict | Stop and review the conflict before merging; do not force-push or discard local files. |
 
-## 8. Validation tools
+## 9. Validation tools
 
 - [Google Search Console](https://search.google.com/search-console): indexing and sitemap status.
 - [Google Rich Results Test](https://search.google.com/test/rich-results): profile structured data eligibility.
@@ -328,14 +383,14 @@ These are simulated homepage results, not site-wide or real-user measurements. I
 
 ### Periodic follow-up checks
 
-- GitHub Pages: recheck the previously pending DNS validation status; the public DNS, HTTPS and homepage redirects passed earlier tests.
-- Search Console: check indexing of requested pages and sitemap status; verify structured-data eligibility if not already confirmed.
-- Cloudflare: confirm actual Web Analytics traffic, not merely script inclusion.
+- GitHub Pages: DNS validation subsequently passed. Recheck the custom domain, HTTPS, and redirects after any domain configuration change.
+- Search Console: the submitted pages were reported as indexed. Periodically check indexing and sitemap status and verify structured-data eligibility if needed.
+- Cloudflare: Web Analytics was reported to be collecting traffic. Review visitor activity periodically.
 - Social sharing: LinkedIn preview was verified; refresh Facebook's cached metadata if it still shows the old Google Sites version.
 - Check real-user performance when sufficient data becomes available. Test after meaningful design changes, not after every small text edit.
 - Email DNS: review the possible duplicate DMARC records separately; do not alter email settings as part of routine website maintenance.
 
-## 9. Backups and safe maintenance
+## 10. Backups and safe maintenance
 
 - Commit and push meaningful changes regularly, including source and generated files.
 - GitHub stores pushed history; uncommitted or unpushed work is not backed up there. Keep a separate backup of important originals and the local project as appropriate.
@@ -344,13 +399,15 @@ These are simulated homepage results, not site-wide or real-user measurements. I
 - Use GitHub Desktop's history and revert functionality to undo a problematic published commit safely. Avoid destructive Git commands, force-pushing, or deleting the repository.
 - This repository is intended for public website content. Do not commit passwords, private research data, API credentials, unpublished sensitive documents, or private notes. `.gitignore` should exclude local-only files without excluding the published `docs/` folder.
 
-## 10. Further documentation
+## 11. Further documentation
 
 - [Quarto websites](https://quarto.org/docs/websites/)
 - [Quarto publishing to GitHub Pages](https://quarto.org/docs/publishing/github-pages.html)
+- [Quarto PDF with Typst](https://quarto.org/docs/output-formats/typst.html)
+- [PDF.js documentation](https://mozilla.github.io/pdf.js/)
 - [GitHub Pages documentation](https://docs.github.com/en/pages)
 - [Cloudflare Web Analytics documentation](https://developers.cloudflare.com/web-analytics/)
 
 ---
 
-Maintenance guide updated December 4, 2026, based on the configuration and test results reported during setup. The complete live repository was not independently audited; verify the intended settings against the source files if they change. Update this README when the site's architecture or publishing workflow changes.
+Maintenance guide updated December 6, 2026, incorporating the generated CV PDF, desktop and mobile preview, and reported website status. Historical performance results are retained from December 3–4, 2026. The complete live repository was not independently audited, so use the current source files to confirm configuration details if they change. Update this README when the site's architecture or publishing workflow changes.
