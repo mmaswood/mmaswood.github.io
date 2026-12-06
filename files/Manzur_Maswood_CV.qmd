@@ -1,0 +1,76 @@
+---
+format:
+  typst:
+    papersize: us-letter
+    mainfont: TeX Gyre Pagella
+    font-paths: [_fonts]
+    toc: false
+    number-sections: false
+filters: [_cv-print.lua]
+---
+
+<!-- Edit the entries in ../cv.qmd. This file controls the PDF. -->
+
+```{=typst}
+#set document(title: "Manzur H. Maswood – Curriculum Vitae", author: "Manzur H. Maswood")
+#set page(
+  paper: "us-letter",
+  margin: (x: 51.84pt, top: 54.55pt, bottom: 51.84pt),
+  footer-descent: 47%,
+  footer: context align(right, text(size: 7.97pt)[Maswood – #counter(page).display("1 of 1", both: true)]),
+)
+#set text(size: 9.963pt, lang: "en", hyphenate: true)
+#set par(justify: true, leading: 5.1pt, spacing: 7.55pt)
+#show link: set text(fill: rgb("#0000ff"))
+
+// The reference uses one centered contact line per row and a full-width hairline.
+#let contact(name, ..lines) = {
+  let rows = lines.pos()
+  let contact-height = 88.7pt + (rows.len() - 4) * 12pt
+  block(width: 100%, height: contact-height, above: 0pt, below: 0pt)[
+    #place(top + center, dy: -2.6pt, text(size: 17.22pt, weight: "bold", name))
+    #for (i, row) in rows.enumerate() {
+      let dy = 17.75pt + 11.96pt * i + if i == rows.len() - 1 { 2.5pt } else { 0pt }
+      place(top + center, dy: dy, row)
+    }
+    #place(bottom + left, line(length: 100%, stroke: 0.4pt))
+  ]
+}
+#let section(label, entries, first: false) = block(
+  width: 100%, above: if first { 30.7pt } else { 20pt }, below: 0pt,
+  grid(
+    columns: (80.64pt, 1fr), column-gutter: 15.84pt,
+    align(right + top, par(justify: false, text(hyphenate: false, smallcaps(label)))),
+    entries,
+  ),
+)
+#let dated(title, date, ..rest) = block(
+  above: 9.55pt, below: 9.55pt, width: 100%, breakable: false,
+  {
+    set par(spacing: 0pt)
+    grid(columns: (1fr, auto), column-gutter: 8pt, align: (left + top, right + top),
+      title, text(hyphenate: false, date))
+    if rest.pos().len() > 0 {
+      v(5.1pt)
+      rest.pos().first()
+    }
+  },
+)
+#let citation(body) = block(
+  above: 9.55pt, below: 0pt, width: 100%, breakable: false,
+  par(hanging-indent: 11pt, body),
+)
+// External-link mark, drawn so it needs no icon font.
+#let article-mark = box(width: 9pt, height: 6.9pt, baseline: 0pt, {
+  let ink = 1pt + rgb("#8b1a1a")
+  place(top + left, line(start: (1pt, 2pt), end: (4pt, 2pt), stroke: ink))
+  place(top + left, line(start: (1pt, 2pt), end: (1pt, 8pt), stroke: ink))
+  place(top + left, line(start: (1pt, 8pt), end: (7pt, 8pt), stroke: ink))
+  place(top + left, line(start: (7pt, 8pt), end: (7pt, 5pt), stroke: ink))
+  place(top + left, line(start: (3.5pt, 5.5pt), end: (8pt, 1pt), stroke: ink))
+  place(top + left, line(start: (4.8pt, 1pt), end: (8pt, 1pt), stroke: ink))
+  place(top + left, line(start: (8pt, 1pt), end: (8pt, 4.2pt), stroke: ink))
+})
+```
+
+{{< include ../cv.qmd >}}

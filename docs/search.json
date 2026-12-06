@@ -1,45 +1,171 @@
 [
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
     "section": "",
-    "text": "My approach to teaching centers on helping students develop the intellectual confidence and analytical skills necessary to engage critically with information, evaluate evidence, and apply theoretical knowledge to meaningful problems.\nMy teaching philosophy is grounded in three interconnected pedagogical commitments.\n\nStudent-Centered Active Learning\nI design learning experiences that encourage students to actively engage with concepts rather than passively receive information. Through collaborative exercises, applied problems, and discussion-based activities, I help students connect theoretical knowledge with real-world communication challenges.\n\n\nScaffolding Complex Tasks\nI break challenging intellectual and methodological tasks into manageable stages, providing structured guidance and feedback as students develop greater competence and independence. This approach is particularly important when teaching research design, quantitative methods, and analytical writing.\n\n\nBackward Design\nI begin instructional planning by identifying the knowledge and skills students should develop, determining how those learning outcomes can be demonstrated, and designing activities and assessments that support their achievement.\n\nAcross these commitments, I seek to create an inclusive and supportive learning environment in which students learn to formulate meaningful questions, critically evaluate evidence, and communicate the reasoning behind their decisions.\nIn quantitative research instruction, I emphasize not only how to apply a statistical method, but also why a particular measure, research design, or analytical approach is appropriate and what conclusions it can support."
+    "text": "Manzur H. Maswood\nPhD Student in Mass Communications\nDepartment of Life Sciences Communication, University of Wisconsin–Madison\nHiram Smith Hall, 1545 Observatory Drive, Madison, WI 53706\nmaswood@wisc.edu | www.maswood.study"
   },
   {
-    "objectID": "teaching.html#teaching-philosophy",
-    "href": "teaching.html#teaching-philosophy",
-    "title": "Teaching",
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nPh.D., Mass Communications, University of Wisconsin–Madison, Madison, WI · 2023–\nDoctoral Minor: Quantitative Methods\nM.S., Journalism and Mass Communications, University of Kansas, Lawrence, KS · 2023\nM.A., English, The People’s University of Bangladesh, Dhaka, Bangladesh · 2012\nB.A. (Honors), English, The People’s University of Bangladesh, Dhaka, Bangladesh · 2011"
+  },
+  {
+    "objectID": "cv.html#journalism-experience",
+    "href": "cv.html#journalism-experience",
+    "title": "Curriculum Vitae",
+    "section": "Journalism Experience",
+    "text": "Journalism Experience\nStaff Correspondent · 2013–2021\nNew Age, Dhaka, Bangladesh\nCovered national politics for a leading English-language daily, including reporting on Bangladesh’s then opposition leader, a former prime minister. Also covered health, agriculture, the environment, and science.\nSports Reporter · 2013\nUnited News of Bangladesh, Dhaka, Bangladesh\nCovered national sports."
+  },
+  {
+    "objectID": "cv.html#research-areas-and-methods",
+    "href": "cv.html#research-areas-and-methods",
+    "title": "Curriculum Vitae",
+    "section": "Research Areas and Methods",
+    "text": "Research Areas and Methods\nResearch Areas: Science Communication; Political Communication; Health Communication; Strategic Communication; Artificial Intelligence\nResearch Topics: Populist challenges to authority; legitimacy of authority; trust and mistrust of scientific institutions; science branding; anti-intellectualism; “Do Your Own Research” beliefs; source use and credibility; health and risk communication; AI-mediated communication\nMethods: Survey research; experiments; psychometric scale development; structural equation modeling and latent-variable analysis; causal inference; quantitative and computational content analysis; R"
+  },
+  {
+    "objectID": "cv.html#dissertation",
+    "href": "cv.html#dissertation",
+    "title": "Curriculum Vitae",
+    "section": "Dissertation",
+    "text": "Dissertation\nSocial Grievances, Elite Messaging, and Populist Challenges to Scientific Authority\nThree-study program linking audience predispositions, communication environments, and conditional media effects: (1) survey of social and cultural foundations of science-populist receptivity; (2) content analysis of elite legitimacy-questioning rhetoric; (3) survey experiment testing heterogeneous effects of elite messages."
+  },
+  {
+    "objectID": "cv.html#peer-reviewed-journal-article",
+    "href": "cv.html#peer-reviewed-journal-article",
+    "title": "Curriculum Vitae",
+    "section": "Peer-Reviewed Journal Article",
+    "text": "Peer-Reviewed Journal Article\nPei, J., Vu, H. T., Wu, Y., & Maswood, M. H. (2026). Hoax, fraud, scam, or lie: A corpus analysis of framing strategies used by Fox News to dismiss climate change over 24 years. Journalism Studies, 27(11), 1493–1514. https://doi.org/10.1080/1461670X.2026.2647270"
+  },
+  {
+    "objectID": "cv.html#working-papers",
+    "href": "cv.html#working-papers",
+    "title": "Curriculum Vitae",
+    "section": "Working Papers",
+    "text": "Working Papers\nMaswood, M. H., Chinn, S., Hasell, A., Wellman, M.A., Hiaeshutter-Rice, D. (Working Paper) Scientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak.\nMaswood, M. H., Newman, T. P. & Beets, B. (Working Paper) Science as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention."
+  },
+  {
+    "objectID": "cv.html#manuscripts-in-preparation",
+    "href": "cv.html#manuscripts-in-preparation",
+    "title": "Curriculum Vitae",
+    "section": "Manuscripts in Preparation",
+    "text": "Manuscripts in Preparation\nMaswood, M. H., Xenos, M. A. & Williamson, L. D. (Manuscript in Preparation) Measuring Inequality-Based Science Mistrust: A Psychometric Validation and Identity-Based Comparisons.\nMaswood, M. H. & Xenos, M. A. (Manuscript in Preparation) Candidate Positioning in an Age of Populist Conflict: Mapping the Contours of Elite Alignment with Science in U.S. Campaigns.\nMaswood, M. H. & Newman, T. P. (Manuscript in Preparation) Expecting Solutions from Science: Functional, Experiential, and Symbolic Perceptions of Science and Environmental Problem-Solving.\nMaswood, M. H., Xenos, M. A. & Chinn, S. (Manuscript in Preparation) Dismal Science? How Conservative Media Question the Legitimacy of Scientific Authority.\nMaswood, M. H. & Newman, T. P. (Manuscript in Preparation) Constructing the Science Brand: Media Representations of CRISPR and Human Brain Organoids.\nMaswood, M. H., Xenos, M. A. & Newman, T. P. (Manuscript in Preparation) Forms of Public Engagement with Science: The Roles of Science Interest, Political Interest, News Attention, Trust in Science, and Party Identification."
+  },
+  {
+    "objectID": "cv.html#research-funding-and-projects",
+    "href": "cv.html#research-funding-and-projects",
+    "title": "Curriculum Vitae",
+    "section": "Research Funding and Projects",
+    "text": "Research Funding and Projects\nCandidate Positioning in an Age of Populist Conflict: Mapping the Contours of Elite Alignment in U.S. Campaigns · 2026\nGraduate Student Research Award, Elections Research Center, University of Wisconsin–Madison\nPublic Attitudes on Science and Policy · 2026\nGraduate Student Researcher | PI: Michael Xenos | Funding: University of Wisconsin–Madison\nPublic Attitudes on Science and Health Information · 2025–2026\nGraduate Project Assistant | PI: Michael Xenos | Funding: National Science Foundation (NSF)\nScience as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science · 2024–2025\nGraduate Student Researcher | PI: Todd Newman | Funding: U.S. Department of Agriculture (USDA)\nBeyond Partisan Identity: The Science Brand as a Psychological Bridge for Environmental Communication · 2024–2025\nGraduate Student Researcher | PI: Todd Newman | Funding: U.S. Department of Agriculture (USDA)\nPublic Attitudes and Understanding of Basic Sciences · 2023–2024\nGraduate Project Assistant | PI: Todd Newman | Funding: Kavli Foundation"
+  },
+  {
+    "objectID": "cv.html#conference-presentations",
+    "href": "cv.html#conference-presentations",
+    "title": "Curriculum Vitae",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\nEom, D. & Maswood, M. H. (2026). Between Panic and Risk: AI Companionship, Media Discourse, and the Governance Consequences of Discursive Misalignment. Paper presentation, 50th Annual Meeting of the Society for Social Studies of Science (4S), October 7–10, Toronto, Canada.\nMaswood, M. H., & Newman, T. P. (2026). Public Understanding of Science: How identities and media attention shape brand perceptions of science in a polarized landscape. Poster refereed research paper presentation, 109th Annual Conference of the Association for Education in Journalism and Mass Communication, New Orleans, LA.\nMaswood, M. H. (2026). Polarized science: How identities and media exposure shape brand concepts of science. Paper presentation, AEJMC Midwinter Conference, Norman, OK.\nMaswood, M. H. (2024). What strategies media take to politicize science? Paper presentation, AEJMC Midwinter Conference, Norman, OK.\nPei, J., Vu, H. T., Maswood, M. H., & Wu, Y. (2023). Hoax, fraud, scam, or lie: A corpus analysis of strategies used by Fox News to dismiss climate change in the last two decades. Paper presentation, 73rd Annual Conference of the International Communication Association, Toronto, Canada.\nMaswood, M. H. (2022). “Journalists as salesmen”: How the use of web analytics changes the newsroom environment in Bangladesh. Poster presentation, 106th Annual Conference of the Association for Education in Journalism and Mass Communication, Detroit, MI.\nMaswood, M. H. (2022). Is there a relationship between COVID-19 vaccine hesitancy and the perception of the development of vaccines? Paper presentation, AEJMC Midwinter Conference, Norman, OK.\nIslam, M. K., Alam, A. S., & Maswood, M. H. (2020). What is wrong with Bangladesh Coronavirus Task Force briefings? Paper presentation, 106th Annual Convention of the National Communication Association."
+  },
+  {
+    "objectID": "cv.html#teaching-areas",
+    "href": "cv.html#teaching-areas",
+    "title": "Curriculum Vitae",
+    "section": "Teaching Areas",
+    "text": "Teaching Areas\nScience Communication; Political Communication; Research Methods; Public Relations & Strategic Communication; Social Media & Digital Communication; Risk Communication; Health Communication; News Writing"
+  },
+  {
+    "objectID": "cv.html#teaching-experience",
+    "href": "cv.html#teaching-experience",
+    "title": "Curriculum Vitae",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\nTeaching Assistant, LSC 432: Social Media for the Sciences · Fall 2026\nUniversity of Wisconsin–Madison | Class size: 5 graduate and 44 undergraduate students. Delivering lecture; Grading, student advising, and course activities.\nTeaching Assistant, LSC 625: Risk Communication · Spring 2026\nUniversity of Wisconsin–Madison | Class size: 10 graduate and 18 undergraduate students. Evaluated and mentored 10 undergraduate research projects; graded assignments, provided feedback, and held office hour.\nTeaching Assistant, LSC 450: Documentary Photography for the Sciences · Fall 2025\nUniversity of Wisconsin–Madison | Class size: 5 graduate and 39 undergraduate students. Led discussions, prepared class lectures for the instructor, graded assignments, provided scaffolded feedback, and held office hour.\nTeaching Assistant, LSC 250: Research Methods in the Communication Industry · Spring 2025\nUniversity of Wisconsin–Madison | Class size: 85 undergraduates. Delivered instruction on research concepts and social-science data analysis; guided applied content-analysis exercises; mentored class projects; graded assignments and exams; provided in-class feedback; held office hours; managed Canvas.\nTeaching Assistant, LSC 270: Marketing Communication for the Sciences · Fall 2024\nUniversity of Wisconsin–Madison | Class size: 68 undergraduates. Graded and advised on class projects and assignments; held office hours and provided student support.\nTeaching Assistant, JMC 420: Strategic Communication II: Principles of Advertising and Public Relations · Spring 2023\nUniversity of Kansas | Class size: 41 undergraduates. Evaluated class projects and assignments; prepared class materials; documented peer feedback; moderated class activities.\nTeaching Assistant, JMC 320: Strategic Communication I: Introduction to Strategic Communication · Spring 2023\nUniversity of Kansas | Class size: 138 undergraduates. Evaluated projects and assignments; proctored quizzes and exams; assisted class activities; coordinated research-pool participation.\nTeaching Assistant, JMC 618: First Amendment and Media · Fall 2022\nUniversity of Kansas | Class size: 96 undergraduates. Graded class projects and assignments.\nTeaching Assistant, JMC 101: Media and Society · Fall 2021–Fall 2022\nUniversity of Kansas | Three semesters; enrollments of 292, 139, and 428 undergraduates. Graded assignments, proctored in-class exams, and advised students on assignments."
+  },
+  {
+    "objectID": "cv.html#leadership-and-service",
+    "href": "cv.html#leadership-and-service",
+    "title": "Curriculum Vitae",
+    "section": "Leadership and Service",
+    "text": "Leadership and Service\nResearch Coordinator, Communication Research Group · Current\nCoordinate meetings and cross-university communication; organize research tasks, track project progress, and facilitate collaborative project development in a graduate-student-led research community.\nConference Submission Reviewer, Association for Education in Journalism and Mass Communication (AEJMC) · Ongoing\nProvide constructive, methodologically appropriate peer review for conference submissions across communication research areas.\nConference Submission Reviewer, International Communication Association (ICA) · Ongoing\nProvide constructive, methodologically appropriate peer review for conference submissions across communication research areas.\nDepartmental Citizenship, Department of Life Sciences Communication, University of Wisconsin–Madison · Current\nParticipate in meetings and initiatives concerning departmental climate, participation, and the collective academic environment; contribute graduate-student perspectives.\nBangladesh Health Reporters’ Forum, Bangladesh\nCommunication Secretary (one-year term); Executive Committee Member (two-year term). Supported communication, coordination, and professional activities among health and public-health journalists.\nNatural Agriculture – Community Communication Support in Bangladesh\nDeveloped communication materials and digital outreach; translated technical information; documented farmers’ experiences; supported communication with relevant audiences for an initiative serving marginalized farmers."
+  },
+  {
+    "objectID": "cv.html#awards-fellowships-and-scholarships",
+    "href": "cv.html#awards-fellowships-and-scholarships",
+    "title": "Curriculum Vitae",
+    "section": "Awards, Fellowships and Scholarships",
+    "text": "Awards, Fellowships and Scholarships\nNellie McCannon Scholarship, UW–Madison · 2026–2027\nJean A. Shipman Scholarship, UW–Madison · 2026\nProfessional Development Travel Award, Life Sciences Communication, UW–Madison · Summer 2026\nProfessional Development Travel Award, Life Sciences Communication, UW–Madison · Spring 2026\nLife Sciences Communication Summer Fellowship, UW-Madison · 2026\nElection Research Center Summer Project Assistantship and Tuition Award, UW-Madison · 2026\nBruce Linton Scholarship, University of Kansas · 2022, 2023\nSchool of Journalism & Mass Communications Scholarship, University of Kansas · 2022, 2023\nResearch Travel Award, University of Kansas · 2022, 2023\nJournalism Fellowship, Diabetic Association of Bangladesh-Novo Nordisk · 2021\nMedia Fellowship Award, Directorate General of Family Planning, Bangladesh · 2020\nYoung Media Fellowship, WaterAid Bangladesh · 2019\nUniversal Health Coverage Journalism Fellowship, University of Dhaka-USAID · 2017\nMerit List Tuition Assistance Award, The People’s University of Bangladesh · 2010, 2011, 2012"
+  },
+  {
+    "objectID": "cv.html#professional-affiliations",
+    "href": "cv.html#professional-affiliations",
+    "title": "Curriculum Vitae",
+    "section": "Professional Affiliations",
+    "text": "Professional Affiliations\nStudent Member, Association for Education in Journalism and Mass Communication (AEJMC) · 2021–Present\nDivisions: Communicating Science, Health, Environment & Risk (ComSHER); Mass Communication & Society; Political Communication; Public Relations; Advertising."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
     "section": "",
-    "text": "My approach to teaching centers on helping students develop the intellectual confidence and analytical skills necessary to engage critically with information, evaluate evidence, and apply theoretical knowledge to meaningful problems.\nMy teaching philosophy is grounded in three interconnected pedagogical commitments.\n\nStudent-Centered Active Learning\nI design learning experiences that encourage students to actively engage with concepts rather than passively receive information. Through collaborative exercises, applied problems, and discussion-based activities, I help students connect theoretical knowledge with real-world communication challenges.\n\n\nScaffolding Complex Tasks\nI break challenging intellectual and methodological tasks into manageable stages, providing structured guidance and feedback as students develop greater competence and independence. This approach is particularly important when teaching research design, quantitative methods, and analytical writing.\n\n\nBackward Design\nI begin instructional planning by identifying the knowledge and skills students should develop, determining how those learning outcomes can be demonstrated, and designing activities and assessments that support their achievement.\n\nAcross these commitments, I seek to create an inclusive and supportive learning environment in which students learn to formulate meaningful questions, critically evaluate evidence, and communicate the reasoning behind their decisions.\nIn quantitative research instruction, I emphasize not only how to apply a statistical method, but also why a particular measure, research design, or analytical approach is appropriate and what conclusions it can support."
+    "text": "Google Scholar · ORCID"
   },
   {
-    "objectID": "teaching.html#teaching-interests",
-    "href": "teaching.html#teaching-interests",
-    "title": "Teaching",
-    "section": "Teaching Interests",
-    "text": "Teaching Interests\nMy research background, methodological training, and instructional experience inform my interests in teaching undergraduate and graduate courses across the following areas.\n\n\nScience Communication\nPolitical Communication\nQuantitative Research Methods\nSurvey and Experimental Research\nRisk Communication\nStrategic Communication\nSocial Media and Digital Communication\nMisinformation and Media Literacy"
+    "objectID": "publications.html#peer-reviewed-journal-articles",
+    "href": "publications.html#peer-reviewed-journal-articles",
+    "title": "Publications",
+    "section": "Peer-Reviewed Journal Articles",
+    "text": "Peer-Reviewed Journal Articles\n\n2026\n\nHoax, Fraud, Scam, or Lie: A Corpus Analysis of Framing Strategies Used by Fox News to Dismiss Climate Change Over 24 Years\nPei, J., Vu, H. T., Wu, Y., & Maswood, M. H. (2026).\nJournalism Studies, 27(11), 1493–1514.\nArticle · DOI"
   },
   {
-    "objectID": "teaching.html#instructional-experience",
-    "href": "teaching.html#instructional-experience",
-    "title": "Teaching",
-    "section": "Instructional Experience",
-    "text": "Instructional Experience\nMy teaching experience spans undergraduate and graduate education at the University of Wisconsin–Madison and the University of Kansas. I have contributed to courses ranging from small, discussion-oriented classes to large undergraduate lectures through instructional delivery, assignment development, research mentorship, assessment, and student advising.\n\nUniversity of Wisconsin–Madison\n\nLSC 432 — Social Media for the Sciences\nTeaching Assistant | Fall 2026 | Graduate and undergraduate\n51 students: 5 graduate and 46 undergraduate\nDeliver lectures and workshops on social media communication, guide applied communication projects, mentor graduate and honors undergraduate research papers, and provide individualized feedback on assignments.\n\n\nLSC 625 — Risk Communication\nTeaching Assistant | Spring 2026 | Graduate and undergraduate\n28 students: 10 graduate and 18 undergraduate\nGuided student research projects, supported the application of risk communication concepts, evaluated assignments, and provided individual feedback and research guidance.\n\n\nLSC 450 — Documentary Photography for the Sciences\nTeaching Assistant | Fall 2025 | Graduate and undergraduate\n44 students: 5 graduate and 39 undergraduate\nFacilitated discussion sections, developed instructional materials, evaluated coursework, and supported students in visual communication assignments.\n\n\nLSC 250 — Research Methods in the Communication Industry\nTeaching Assistant | Spring 2025 | Undergraduate\n85 students\nDelivered lectures on research methodology and data analysis, guided student research projects, assessed coursework and examinations, and supported students in applying empirical research methods to communication problems.\n\n\nLSC 270 — Marketing Communication for the Sciences\nTeaching Assistant | Fall 2024 | Undergraduate\n68 students\nGuided applied marketing communication projects, evaluated assignments, and provided feedback on students’ strategic communication decisions.\n\n\n\nUniversity of Kansas\n\nJMC 420 — Strategic Communication II: Principles of Advertising and Public Relations\nTeaching Assistant | Spring 2023 | Undergraduate\n41 students\nSupported applied strategic communication projects, facilitated classroom activities, and evaluated student work.\n\n\nJMC 320 — Strategic Communication I: Introduction to Strategic Communication\nTeaching Assistant | Spring 2023 | Undergraduate\n138 students\nAssessed student projects, supported classroom instruction and examinations, and coordinated research participation activities.\n\n\nJMC 618 — First Amendment and Media\nTeaching Assistant | Fall 2022 | Undergraduate\n96 students\nEvaluated coursework and class projects.\n\n\nJMC 101 — Media and Society\nTeaching Assistant | Fall 2021, Spring 2022, and Fall 2022 | Undergraduate\nClass enrollments ranging from 139 to 428 students\nSupported large-enrollment instruction through assessment, examination administration, and individualized assignment guidance."
+    "objectID": "publications.html#working-papers",
+    "href": "publications.html#working-papers",
+    "title": "Publications",
+    "section": "Working Papers",
+    "text": "Working Papers\n\nScientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak\nLead author\n\n\nScience as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention\nLead author"
   },
   {
-    "objectID": "teaching.html#student-research-mentorship",
-    "href": "teaching.html#student-research-mentorship",
-    "title": "Teaching",
-    "section": "Student Research Mentorship",
-    "text": "Student Research Mentorship\nAn important component of my teaching is guiding students through the process of developing research questions, selecting appropriate evidence, conducting systematic analyses, and communicating their findings.\nMy instructional mentorship includes:\n\nGuiding undergraduate research projects in communication research methods and risk communication.\nMentoring graduate and honors undergraduate students in developing independent research papers.\nHelping students translate broad research interests into specific, empirically answerable research questions.\nProviding feedback on research design, measurement, analytical approaches, and interpretation of findings.\nSupporting students in developing academic writing and evidence-based argumentation skills.\n\nI view research mentorship as an opportunity to help students develop intellectual independence rather than simply complete individual assignments."
+    "objectID": "publications.html#peer-reviewed-conference-presentations",
+    "href": "publications.html#peer-reviewed-conference-presentations",
+    "title": "Publications",
+    "section": "Peer-Reviewed Conference Presentations",
+    "text": "Peer-Reviewed Conference Presentations\n\n2026\n\nEom, D., & Maswood, M. (2026). Between Panic and Risk: AI Companionship, Media Discourse, and the Governance Consequences of Discursive Misalignment.\n50th Annual Meeting of the Society for Social Studies of Science (4S), October 7–10, Toronto, Canada.\nPaper presentation\n\n\nMaswood, M. H., & Newman, T. P. (2026). Public Understanding of Science: How Identities and Media Attention Shape Brand Perceptions of Science in a Polarized Landscape.\n109th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC), August 5–8, New Orleans, Louisiana.\nRefereed poster presentation\n\n\nMaswood, M. H. (2026). Polarized Science: How Identities and Media Exposure Shape Brand Concepts of Science.\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 6–7, Norman, Oklahoma.\nPaper presentation\n\n\n\n2024\n\nMaswood, M. H. (2024). What Strategies Media Take to Politicize Science?\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 1–2, Norman, Oklahoma.\nPaper presentation\n\n\n\n2023\n\nPei, J., Vu, H. T., Maswood, M. H., & Wu, Y. (2023). Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Strategies Used by Fox News to Dismiss Climate Change in the Last Two Decades.\n73rd Annual Conference of the International Communication Association (ICA), May 25–29, Toronto, Canada.\nPaper presentation\n\n\n\n2022\n\nMaswood, M. H. (2022). “Journalists as Salesmen”: How the Use of Web Analytics Changes the Newsroom Environment in Bangladesh.\n106th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC), August 3–6, Detroit, Michigan.\nPoster presentation\n\n\nMaswood, M. H. (2022). Is There a Relationship Between COVID-19 Vaccine Hesitancy and the Perception of the Development of Vaccines?\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 4–5, Norman, Oklahoma.\nPaper presentation\n\n\n\n2020\n\nIslam, M. K., Alam, A. S., & Maswood, M. H. (2020). What Is Wrong with Bangladesh Coronavirus Task Force Briefings?\n106th Annual Convention of the National Communication Association (NCA), October 26–November 17, Indianapolis, Indiana.\nPaper presentation"
   },
   {
-    "objectID": "teaching.html#instructional-development",
-    "href": "teaching.html#instructional-development",
-    "title": "Teaching",
-    "section": "Instructional Development",
-    "text": "Instructional Development\nI develop instructional materials and learning activities that connect communication theory, methodological reasoning, and practical application.\nMy instructional development experience includes:\n\nLectures and instructional materials on communication research methods and data analysis.\nWorkshops connecting social media communication theory with applied content development.\nStructured research paper guidelines for graduate and honors undergraduate students.\nDiscussion activities examining misinformation, emerging technologies, and the implications of artificial intelligence for communication.\nAssessment rubrics and structured feedback for applied communication projects.\n\nMy broader goal as an educator is to help students become thoughtful communication professionals, independent researchers, and critical consumers of information."
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Manzur H. Maswood",
+    "section": "",
+    "text": "I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication.\nBefore entering academia, I spent eight years reporting for New Age, a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science.\nI study how people’s social positions and their economic and cultural grievances shape anti-establishment attitudes and judgments about the legitimacy of institutional authority. I also examine how messages from political leaders and other elites can bring these grievances to the fore or reinforce them."
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Manzur H. Maswood",
+    "section": "",
+    "text": "I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication.\nBefore entering academia, I spent eight years reporting for New Age, a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science.\nI study how people’s social positions and their economic and cultural grievances shape anti-establishment attitudes and judgments about the legitimacy of institutional authority. I also examine how messages from political leaders and other elites can bring these grievances to the fore or reinforce them."
+  },
+  {
+    "objectID": "index.html#research-agenda",
+    "href": "index.html#research-agenda",
+    "title": "Manzur H. Maswood",
+    "section": "Research Agenda",
+    "text": "Research Agenda\nThree interconnected themes organize my research program:\n\nSocial Divisions & Grievances\nI examine how economic hardship and a perceived loss of respect for one’s community shape how people evaluate institutions and participate in politics.\n\n\nInstitutional Authority & Legitimacy\nI study when people consider it legitimate for scientific and political institutions to guide public decisions and why they sometimes challenge that authority.\n\n\nScience Perceptions & Engagement\nI examine how people’s experiences with science, the uses they see for it, and what it symbolizes to them shape whether and how they engage with science.\n\nAcross these themes, I examine how social, cultural, psychological, and communicative processes help explain differences in public attitudes and behavior, even among people who identify with the same political party."
+  },
+  {
+    "objectID": "index.html#methodological-expertise",
+    "href": "index.html#methodological-expertise",
+    "title": "Manzur H. Maswood",
+    "section": "Methodological Expertise",
+    "text": "Methodological Expertise\nI use surveys, experiments, psychometric scale development, structural equation modeling, and large-scale computational text analysis to study political attitudes and public engagement with science."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Manzur H. Maswood",
+    "section": "Contact",
+    "text": "Contact\nDepartment of Life Sciences Communication\nUniversity of Wisconsin–Madison\nHiram Smith Hall\n1545 Observatory Drive\nMadison, WI 53706, USA\nEmail: maswood@wisc.edu"
   },
   {
     "objectID": "research.html",
@@ -84,73 +210,45 @@
     "text": "Research Funding and Collaborations\nMuch of my research is conducted through collaborative, multi-investigator projects examining the political and ideological dimensions of science.\nAs a researcher on faculty-led teams, I have contributed to grant-funded projects supported by:\n\nU.S. National Science Foundation (NSF)\nU.S. Department of Agriculture (USDA)\nKavli Foundation\n\nI have also secured competitive student research funding, including an award from the Elections Research Center at the University of Wisconsin–Madison."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Manzur H. Maswood",
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
     "section": "",
-    "text": "I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication.\nBefore entering academia, I spent eight years reporting for New Age, a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science.\nI study how people’s social positions and their economic and cultural grievances shape anti-establishment attitudes and judgments about the legitimacy of institutional authority. I also examine how messages from political leaders and other elites can bring these grievances to the fore or reinforce them."
+    "text": "My approach to teaching centers on helping students develop the intellectual confidence and analytical skills necessary to engage critically with information, evaluate evidence, and apply theoretical knowledge to meaningful problems.\nMy teaching philosophy is grounded in three interconnected pedagogical commitments.\n\nStudent-Centered Active Learning\nI design learning experiences that encourage students to actively engage with concepts rather than passively receive information. Through collaborative exercises, applied problems, and discussion-based activities, I help students connect theoretical knowledge with real-world communication challenges.\n\n\nScaffolding Complex Tasks\nI break challenging intellectual and methodological tasks into manageable stages, providing structured guidance and feedback as students develop greater competence and independence. This approach is particularly important when teaching research design, quantitative methods, and analytical writing.\n\n\nBackward Design\nI begin instructional planning by identifying the knowledge and skills students should develop, determining how those learning outcomes can be demonstrated, and designing activities and assessments that support their achievement.\n\nAcross these commitments, I seek to create an inclusive and supportive learning environment in which students learn to formulate meaningful questions, critically evaluate evidence, and communicate the reasoning behind their decisions.\nIn quantitative research instruction, I emphasize not only how to apply a statistical method, but also why a particular measure, research design, or analytical approach is appropriate and what conclusions it can support."
   },
   {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
-    "title": "Manzur H. Maswood",
+    "objectID": "teaching.html#teaching-philosophy",
+    "href": "teaching.html#teaching-philosophy",
+    "title": "Teaching",
     "section": "",
-    "text": "I am a PhD researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication.\nBefore entering academia, I spent eight years reporting for New Age, a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science.\nI study how people’s social positions and their economic and cultural grievances shape anti-establishment attitudes and judgments about the legitimacy of institutional authority. I also examine how messages from political leaders and other elites can bring these grievances to the fore or reinforce them."
+    "text": "My approach to teaching centers on helping students develop the intellectual confidence and analytical skills necessary to engage critically with information, evaluate evidence, and apply theoretical knowledge to meaningful problems.\nMy teaching philosophy is grounded in three interconnected pedagogical commitments.\n\nStudent-Centered Active Learning\nI design learning experiences that encourage students to actively engage with concepts rather than passively receive information. Through collaborative exercises, applied problems, and discussion-based activities, I help students connect theoretical knowledge with real-world communication challenges.\n\n\nScaffolding Complex Tasks\nI break challenging intellectual and methodological tasks into manageable stages, providing structured guidance and feedback as students develop greater competence and independence. This approach is particularly important when teaching research design, quantitative methods, and analytical writing.\n\n\nBackward Design\nI begin instructional planning by identifying the knowledge and skills students should develop, determining how those learning outcomes can be demonstrated, and designing activities and assessments that support their achievement.\n\nAcross these commitments, I seek to create an inclusive and supportive learning environment in which students learn to formulate meaningful questions, critically evaluate evidence, and communicate the reasoning behind their decisions.\nIn quantitative research instruction, I emphasize not only how to apply a statistical method, but also why a particular measure, research design, or analytical approach is appropriate and what conclusions it can support."
   },
   {
-    "objectID": "index.html#research-agenda",
-    "href": "index.html#research-agenda",
-    "title": "Manzur H. Maswood",
-    "section": "Research Agenda",
-    "text": "Research Agenda\nThree interconnected themes organize my research program:\n\nSocial Divisions & Grievances\nI examine how economic hardship and a perceived loss of respect for one’s community shape how people evaluate institutions and participate in politics.\n\n\nInstitutional Authority & Legitimacy\nI study when people consider it legitimate for scientific and political institutions to guide public decisions and why they sometimes challenge that authority.\n\n\nScience Perceptions & Engagement\nI examine how people’s experiences with science, the uses they see for it, and what it symbolizes to them shape whether and how they engage with science.\n\nAcross these themes, I examine how social, cultural, psychological, and communicative processes help explain differences in public attitudes and behavior, even among people who identify with the same political party."
+    "objectID": "teaching.html#teaching-interests",
+    "href": "teaching.html#teaching-interests",
+    "title": "Teaching",
+    "section": "Teaching Interests",
+    "text": "Teaching Interests\nMy research background, methodological training, and instructional experience inform my interests in teaching undergraduate and graduate courses across the following areas.\n\n\nScience Communication\nPolitical Communication\nQuantitative Research Methods\nSurvey and Experimental Research\nRisk Communication\nStrategic Communication\nSocial Media and Digital Communication\nMisinformation and Media Literacy"
   },
   {
-    "objectID": "index.html#methodological-expertise",
-    "href": "index.html#methodological-expertise",
-    "title": "Manzur H. Maswood",
-    "section": "Methodological Expertise",
-    "text": "Methodological Expertise\nI use surveys, experiments, psychometric scale development, structural equation modeling, and large-scale computational text analysis to study political attitudes and public engagement with science."
+    "objectID": "teaching.html#instructional-experience",
+    "href": "teaching.html#instructional-experience",
+    "title": "Teaching",
+    "section": "Instructional Experience",
+    "text": "Instructional Experience\nMy teaching experience spans undergraduate and graduate education at the University of Wisconsin–Madison and the University of Kansas. I have contributed to courses ranging from small, discussion-oriented classes to large undergraduate lectures through instructional delivery, assignment development, research mentorship, assessment, and student advising.\n\nUniversity of Wisconsin–Madison\n\nLSC 432 — Social Media for the Sciences\nTeaching Assistant | Fall 2026 | Graduate and undergraduate\n51 students: 5 graduate and 46 undergraduate\nDeliver lectures and workshops on social media communication, guide applied communication projects, mentor graduate and honors undergraduate research papers, and provide individualized feedback on assignments.\n\n\nLSC 625 — Risk Communication\nTeaching Assistant | Spring 2026 | Graduate and undergraduate\n28 students: 10 graduate and 18 undergraduate\nGuided student research projects, supported the application of risk communication concepts, evaluated assignments, and provided individual feedback and research guidance.\n\n\nLSC 450 — Documentary Photography for the Sciences\nTeaching Assistant | Fall 2025 | Graduate and undergraduate\n44 students: 5 graduate and 39 undergraduate\nFacilitated discussion sections, developed instructional materials, evaluated coursework, and supported students in visual communication assignments.\n\n\nLSC 250 — Research Methods in the Communication Industry\nTeaching Assistant | Spring 2025 | Undergraduate\n85 students\nDelivered lectures on research methodology and data analysis, guided student research projects, assessed coursework and examinations, and supported students in applying empirical research methods to communication problems.\n\n\nLSC 270 — Marketing Communication for the Sciences\nTeaching Assistant | Fall 2024 | Undergraduate\n68 students\nGuided applied marketing communication projects, evaluated assignments, and provided feedback on students’ strategic communication decisions.\n\n\n\nUniversity of Kansas\n\nJMC 420 — Strategic Communication II: Principles of Advertising and Public Relations\nTeaching Assistant | Spring 2023 | Undergraduate\n41 students\nSupported applied strategic communication projects, facilitated classroom activities, and evaluated student work.\n\n\nJMC 320 — Strategic Communication I: Introduction to Strategic Communication\nTeaching Assistant | Spring 2023 | Undergraduate\n138 students\nAssessed student projects, supported classroom instruction and examinations, and coordinated research participation activities.\n\n\nJMC 618 — First Amendment and Media\nTeaching Assistant | Fall 2022 | Undergraduate\n96 students\nEvaluated coursework and class projects.\n\n\nJMC 101 — Media and Society\nTeaching Assistant | Fall 2021, Spring 2022, and Fall 2022 | Undergraduate\nClass enrollments ranging from 139 to 428 students\nSupported large-enrollment instruction through assessment, examination administration, and individualized assignment guidance."
   },
   {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Manzur H. Maswood",
-    "section": "Contact",
-    "text": "Contact\nDepartment of Life Sciences Communication\nUniversity of Wisconsin–Madison\nHiram Smith Hall\n1545 Observatory Drive\nMadison, WI 53706, USA\nEmail: maswood@wisc.edu"
+    "objectID": "teaching.html#student-research-mentorship",
+    "href": "teaching.html#student-research-mentorship",
+    "title": "Teaching",
+    "section": "Student Research Mentorship",
+    "text": "Student Research Mentorship\nAn important component of my teaching is guiding students through the process of developing research questions, selecting appropriate evidence, conducting systematic analyses, and communicating their findings.\nMy instructional mentorship includes:\n\nGuiding undergraduate research projects in communication research methods and risk communication.\nMentoring graduate and honors undergraduate students in developing independent research papers.\nHelping students translate broad research interests into specific, empirically answerable research questions.\nProviding feedback on research design, measurement, analytical approaches, and interpretation of findings.\nSupporting students in developing academic writing and evidence-based argumentation skills.\n\nI view research mentorship as an opportunity to help students develop intellectual independence rather than simply complete individual assignments."
   },
   {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Google Scholar · ORCID"
-  },
-  {
-    "objectID": "publications.html#peer-reviewed-journal-articles",
-    "href": "publications.html#peer-reviewed-journal-articles",
-    "title": "Publications",
-    "section": "Peer-Reviewed Journal Articles",
-    "text": "Peer-Reviewed Journal Articles\n\n2026\n\nHoax, Fraud, Scam, or Lie: A Corpus Analysis of Framing Strategies Used by Fox News to Dismiss Climate Change Over 24 Years\nPei, J., Vu, H. T., Wu, Y., & Maswood, M. H. (2026).\nJournalism Studies, 27(11), 1493–1514.\nArticle · DOI"
-  },
-  {
-    "objectID": "publications.html#working-papers",
-    "href": "publications.html#working-papers",
-    "title": "Publications",
-    "section": "Working Papers",
-    "text": "Working Papers\n\nScientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak\nLead author\n\n\nScience as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention\nLead author"
-  },
-  {
-    "objectID": "publications.html#peer-reviewed-conference-presentations",
-    "href": "publications.html#peer-reviewed-conference-presentations",
-    "title": "Publications",
-    "section": "Peer-Reviewed Conference Presentations",
-    "text": "Peer-Reviewed Conference Presentations\n\n2026\n\nEom, D., & Maswood, M. (2026). Between Panic and Risk: AI Companionship, Media Discourse, and the Governance Consequences of Discursive Misalignment.\n50th Annual Meeting of the Society for Social Studies of Science (4S), October 7–10, Toronto, Canada.\nPaper presentation\n\n\nMaswood, M. H., & Newman, T. P. (2026). Public Understanding of Science: How Identities and Media Attention Shape Brand Perceptions of Science in a Polarized Landscape.\n109th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC), August 5–8, New Orleans, Louisiana.\nRefereed poster presentation\n\n\nMaswood, M. H. (2026). Polarized Science: How Identities and Media Exposure Shape Brand Concepts of Science.\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 6–7, Norman, Oklahoma.\nPaper presentation\n\n\n\n2024\n\nMaswood, M. H. (2024). What Strategies Media Take to Politicize Science?\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 1–2, Norman, Oklahoma.\nPaper presentation\n\n\n\n2023\n\nPei, J., Vu, H. T., Maswood, M. H., & Wu, Y. (2023). Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Strategies Used by Fox News to Dismiss Climate Change in the Last Two Decades.\n73rd Annual Conference of the International Communication Association (ICA), May 25–29, Toronto, Canada.\nPaper presentation\n\n\n\n2022\n\nMaswood, M. H. (2022). “Journalists as Salesmen”: How the Use of Web Analytics Changes the Newsroom Environment in Bangladesh.\n106th Annual Conference of the Association for Education in Journalism and Mass Communication (AEJMC), August 3–6, Detroit, Michigan.\nPoster presentation\n\n\nMaswood, M. H. (2022). Is There a Relationship Between COVID-19 Vaccine Hesitancy and the Perception of the Development of Vaccines?\nAssociation for Education in Journalism and Mass Communication (AEJMC) Midwinter Conference, March 4–5, Norman, Oklahoma.\nPaper presentation\n\n\n\n2020\n\nIslam, M. K., Alam, A. S., & Maswood, M. H. (2020). What Is Wrong with Bangladesh Coronavirus Task Force Briefings?\n106th Annual Convention of the National Communication Association (NCA), October 26–November 17, Indianapolis, Indiana.\nPaper presentation"
-  },
-  {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Download CV (PDF)\n  \n\n  \n    \n    Open in new tab"
+    "objectID": "teaching.html#instructional-development",
+    "href": "teaching.html#instructional-development",
+    "title": "Teaching",
+    "section": "Instructional Development",
+    "text": "Instructional Development\nI develop instructional materials and learning activities that connect communication theory, methodological reasoning, and practical application.\nMy instructional development experience includes:\n\nLectures and instructional materials on communication research methods and data analysis.\nWorkshops connecting social media communication theory with applied content development.\nStructured research paper guidelines for graduate and honors undergraduate students.\nDiscussion activities examining misinformation, emerging technologies, and the implications of artificial intelligence for communication.\nAssessment rubrics and structured feedback for applied communication projects.\n\nMy broader goal as an educator is to help students become thoughtful communication professionals, independent researchers, and critical consumers of information."
   }
 ]

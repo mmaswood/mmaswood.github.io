@@ -8,9 +8,9 @@ project:
     - publications.qmd
     - teaching.qmd
     - cv.qmd
+    - files/Manzur_Maswood_CV.qmd
     - 404.qmd
   resources:
-    - "files/Manzur_Maswood_CV.pdf"
     - "images/favicon.jpg"
     - "images/portrait.jpg"
     - "CNAME"
