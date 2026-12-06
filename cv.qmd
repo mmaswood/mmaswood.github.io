@@ -21,6 +21,19 @@ Hiram Smith Hall, 1545 Observatory Drive, Madison, WI 53706\
   <a class="cv-download" href="files/Manzur_Maswood_CV.pdf" download><i class="bi bi-download"></i> Download CV (PDF)</a>
   <a class="cv-open" href="files/Manzur_Maswood_CV.pdf" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right"></i> Open in new tab</a>
 </div>
+
+<style>
+#quarto-document-content .cv-contact,
+#quarto-document-content section.level2 {
+  display: none;
+}
+</style>
+
+<iframe
+  src="files/Manzur_Maswood_CV.pdf"
+  title="Manzur H. Maswood’s curriculum vitae"
+  style="display: block; width: 100%; height: 80vh; border: 0;">
+</iframe>
 ```
 
 ## Education
