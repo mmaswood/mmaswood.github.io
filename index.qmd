@@ -54,16 +54,22 @@ about:
 
 I am a Ph.D. researcher in Mass Communications at the University of Wisconsin–Madison, with a doctoral minor in Quantitative Methods. My research bridges science communication and political communication. 
 
-I study how people’s social positions and their economic and cultural grievances shape anti-establishment attitudes and judgments about the legitimacy of institutional authority. I also examine how messages from political leaders and other elites can bring these grievances to the fore or reinforce them. 
+I examine the interplay between social positions, economic and cultural grievances, and political communication in shaping anti-establishment attitudes and judgments about the legitimacy of institutional authority. Central to this inquiry is how political leaders and other elites articulate, activate, and mobilize grievances through their messages, influencing whether and how these grievances translate into challenges to institutional authority. 
 
 ## Research Agenda
 
-Three interconnected themes organize my research program:
+Four interconnected themes organize my research program:
 
 ::: {.research-pillar}
 **Social Divisions & Grievances**
 
 I examine how economic hardship and a perceived loss of respect for one’s community shape how people evaluate institutions and participate in politics. 
+:::
+
+::: {.research-pillar}
+**Communication & Opinion Formation**
+
+I investigate how messages from political leaders, media, and institutions interact with people’s social identities, prior beliefs, and grievances to shape their interpretations of public issues and their attitudes toward institutions.. 
 :::
 
 ::: {.research-pillar}
@@ -75,10 +81,10 @@ I study when people consider it legitimate for scientific and political institut
 ::: {.research-pillar}
 **Science Perceptions & Engagement**
 
-I examine how people’s experiences with science, the uses they see for it, and what it symbolizes to them shape whether and how they engage with science. 
+I explore how people’s experiences with science, the uses they see for it, and what it symbolizes to them shape whether and how they engage with science. 
 :::
 
-Across these themes, I examine how social, cultural, psychological, and communicative processes help explain differences in public attitudes and behavior, even among people who identify with the same political party. 
+Across these themes, I seek to explain why people respond differently to the same public issues and institutions, even when they identify with the same political party. 
 
 ## Methodological Expertise
 
@@ -87,6 +93,8 @@ I use surveys, experiments, psychometric scale development, structural equation 
 ## Journalism Experience 
 
 Before entering academia, I spent eight years reporting for [*New Age*](https://www.newagebd.net/), a leading English-language daily in Bangladesh. I covered politics, including the country’s leader of the opposition, who had previously served as prime minister. I also reported on health, agriculture, the environment, and science. 
+
+Many of the questions that guide my research today grew out of my experiences as a journalist, and those experiences continue to inform my scholarship. 
 
 ## Contact
 
