@@ -127,7 +127,8 @@ mobile.addEventListener('change', loadMobileCV);
 
 **Ph.D., Mass Communications**, University of Wisconsin–Madison, Madison, WI · In Progress
 
-Doctoral Minor: Quantitative Methods
+*Doctoral Minor*: Quantitative Methods\
+*Committee*: Michael A. Xenos (chair), Sedona Chinn, Todd P. Newman, Daniel Bolt 
 
 **M.S., Journalism and Mass Communications**, University of Kansas, Lawrence, KS · 2023
 
@@ -135,25 +136,13 @@ Doctoral Minor: Quantitative Methods
 
 **B.A. (Honors), English**, The People’s University of Bangladesh, Dhaka, Bangladesh · 2011
 
-## Journalism Experience
+## Research Interests
 
-**Staff Correspondent** · 2013–2021
+**Broad Areas**: Political Communication; Science Communication
 
-[*New Age*](https://www.newagebd.net/), Dhaka, Bangladesh\
-Covered national politics for a leading English-language daily, including reporting on Bangladesh’s then opposition leader, a former prime minister. Also covered health, agriculture, the environment, and science.
+**Substantive Interests**: Social Divisions & Grievances; Communication & Opinion Formation; Institutional Authority & Legitimacy; Science Perceptions & Engagement
 
-**Sports Reporter** · 2013
-
-[*United News of Bangladesh*](https://www.unb.com.bd/), Dhaka, Bangladesh\
-Covered national sports.
-
-## Research Areas and Methods
-
-**Research Areas:** Science Communication; Political Communication; Health Communication; Strategic Communication; Artificial Intelligence
-
-**Research Topics:** Populist challenges to authority; legitimacy of authority; trust and mistrust of scientific institutions; science branding; anti-intellectualism; “Do Your Own Research” beliefs; source use and credibility; health and risk communication; AI-mediated communication
-
-**Methods:** Survey research; experiments; psychometric scale development; structural equation modeling and latent-variable analysis; causal inference; quantitative and computational content analysis; R
+**Methodological Interests**: Survey Research; Experiments; Psychometric Scale Development; Structural Equation Modeling; Computational Text Analysis
 
 ## Dissertation
 
@@ -273,6 +262,18 @@ University of Kansas | Class size: 96 undergraduates. Graded class projects and 
 
 University of Kansas | Three semesters; enrollments of 292, 139, and 428 undergraduates. Graded assignments, proctored in-class exams, and advised students on assignments.
 
+## Journalism Experience
+
+**Staff Correspondent** · 2013–2021
+
+[*New Age*](https://www.newagebd.net/), Dhaka, Bangladesh\
+Covered national politics, including reporting on Bangladesh’s then opposition leader, a former prime minister. Also covered health, agriculture, the environment, and science.
+
+**Sports Reporter** · 2013
+
+[*United News of Bangladesh*](https://www.unb.com.bd/), Dhaka, Bangladesh\
+Covered national sports.
+
 ## Leadership and Service
 
 **Research Coordinator**, Communication Research Group · Current
@@ -281,11 +282,11 @@ Coordinate meetings and cross-university communication; organize research tasks,
 
 **Conference Submission Reviewer**, Association for Education in Journalism and Mass Communication (AEJMC) · Ongoing
 
-Provide constructive, methodologically appropriate peer review for conference submissions across communication research areas. 
+Provide peer review for conference submissions across science communication, political communication, health communication, and quantitative research areas. 
 
 **Conference Submission Reviewer**, International Communication Association (ICA) · Ongoing
 
-Provide constructive, methodologically appropriate peer review for conference submissions across communication research areas. 
+Provide peer review for conference submissions across science communication, political communication, health communication, and quantitative research areas. 
 
 **Departmental Citizenship**, Department of Life Sciences Communication, University of Wisconsin–Madison · Current
 
@@ -299,24 +300,23 @@ Developed communication materials and digital outreach; translated technical inf
 
 ## Awards, Fellowships and Scholarships
 
-Nellie McCannon Scholarship, UW–Madison · 2026–2027
+Nellie McCannon Scholarship, University of Wisconsin–Madison · 2026–2027
 
-Jean A. Shipman Scholarship, UW–Madison · 2026
+Jean A. Shipman Scholarship, University of Wisconsin–Madison · 2026
 
-Professional Development Travel Award, Life Sciences Communication,\
-UW–Madison · Summer 2026 
+Professional Development Research Travel Award, Life Sciences Communication, University of Wisconsin–Madison · Summer 2026 
 
-Professional Development Travel Award, Life Sciences Communication,\
-UW–Madison · Spring 2026
+Professional Development Research Travel Award, Life Sciences Communication,\
+University of Wisconsin–Madison · Spring 2026
 
-Life Sciences Communication Summer Fellowship, UW-Madison · 2026
+Life Sciences Communication Summer Fellowship, University of Wisconsin–Madison · 2026
 
 Elections Research Center Summer Project Assistantship and Tuition Award,\
-UW-Madison · 2026
+University of Wisconsin–Madison · 2026
 
 Bruce Linton Scholarship, University of Kansas · 2022, 2023
 
-School of Journalism & Mass Communications Scholarship, University of Kansas · 2022, 2023
+William Allen White School of Journalism & Mass Communications Scholarship, University of Kansas · 2022, 2023
 
 Research Travel Award, University of Kansas · 2022, 2023
 
@@ -326,9 +326,11 @@ Media Fellowship Award, Directorate General of Family Planning, Bangladesh · 20
 
 Young Media Fellowship, WaterAid Bangladesh · 2019
 
-Universal Health Coverage Journalism Fellowship, University of Dhaka-USAID · 2017
+Universal Health Coverage Journalism Fellowship,\
+University of Dhaka-USAID · 2017
 
-Merit List Tuition Assistance Award, The People’s University of Bangladesh · 2010, 2011, 2012
+Merit List Tuition Assistance Award,\
+The People’s University of Bangladesh · 2010, 2011, 2012
 
 ## Professional Affiliations
 
@@ -345,7 +347,7 @@ Email: [xenos@wisc.edu](mailto:xenos@wisc.edu)\
 Phone: 608.262.0654
 
 **Sedona Chinn, Ph.D.**\
-Associate Professor, Department of Life Sciences Communication\
+Associate Professor, Department of Community and Environmental Sociology\
 University of Wisconsin–Madison\
 Email: [schinn@wisc.edu](mailto:schinn@wisc.edu)\
 Phone: 608.265.4259
