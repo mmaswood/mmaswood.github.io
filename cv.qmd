@@ -138,9 +138,9 @@ mobile.addEventListener('change', loadMobileCV);
 
 ## Research Interests
 
-**Broad Areas**: Political Communication; Science Communication
+**Broad Areas**: Political Communication; Science Communication; Health Communication
 
-**Substantive Interests**: Social Divisions & Grievances; Communication & Opinion Formation; Institutional Authority & Legitimacy; Science Perceptions & Engagement
+**Substantive Interests**: Social Divisions & Grievances; Institutional Authority & Legitimacy; Communication & Opinion Formation; Science Perceptions & Engagement
 
 **Methodological Interests**: Survey Research; Experiments; Psychometric Scale Development; Structural Equation Modeling; Computational Text Analysis
 
@@ -300,37 +300,35 @@ Developed communication materials and digital outreach; translated technical inf
 
 ## Awards, Fellowships and Scholarships
 
-Nellie McCannon Scholarship, University of Wisconsin–Madison · 2026–2027
+**Nellie McCannon Scholarship**, University of Wisconsin–Madison · 2026–2027
 
-Jean A. Shipman Scholarship, University of Wisconsin–Madison · 2026
+**Jean A. Shipman Scholarship**, University of Wisconsin–Madison · 2026
 
-Professional Development Research Travel Award, Life Sciences Communication, University of Wisconsin–Madison · Summer 2026 
+**Professional Development Research Travel Award**, Life Sciences Communication, University of Wisconsin–Madison · Summer 2026 
 
-Professional Development Research Travel Award, Life Sciences Communication,\
+**Professional Development Research Travel Award**, Life Sciences Communication,\
 University of Wisconsin–Madison · Spring 2026
 
-Life Sciences Communication Summer Fellowship, University of Wisconsin–Madison · 2026
+**Summer Fellowship**, Life Sciences Communication, University of Wisconsin–Madison · 2026
 
-Elections Research Center Summer Project Assistantship and Tuition Award,\
-University of Wisconsin–Madison · 2026
+**Summer Project Assistantship and Tuition Award**, Elections Research Center, University of Wisconsin–Madison · 2026
 
-Bruce Linton Scholarship, University of Kansas · 2022, 2023
+**Bruce Linton Scholarship**, University of Kansas · 2022, 2023
 
-William Allen White School of Journalism & Mass Communications Scholarship, University of Kansas · 2022, 2023
+**William Allen White School of Journalism & Mass Communications Scholarship**, University of Kansas · 2022, 2023
 
-Research Travel Award, University of Kansas · 2022, 2023
+**Research Travel Award**, University of Kansas · 2022, 2023
 
-Journalism Fellowship, Diabetic Association of Bangladesh-Novo Nordisk · 2021
+**Journalism Fellowship**, Diabetic Association of Bangladesh-Novo Nordisk · 2021
 
-Media Fellowship Award, Directorate General of Family Planning, Bangladesh · 2020
+**Media Fellowship Award**, Directorate General of Family Planning, Bangladesh · 2020
 
-Young Media Fellowship, WaterAid Bangladesh · 2019
+**Young Media Fellowship**, WaterAid Bangladesh · 2019
 
-Universal Health Coverage Journalism Fellowship,\
+**Universal Health Coverage Journalism Fellowship**,\
 University of Dhaka-USAID · 2017
 
-Merit List Tuition Assistance Award,\
-The People’s University of Bangladesh · 2010, 2011, 2012
+**Merit List Tuition Assistance Award**, Department of English, The People’s University of Bangladesh · 2010, 2011, 2012
 
 ## Professional Affiliations
 
