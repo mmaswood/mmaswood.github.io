@@ -20,7 +20,7 @@ filters: [_cv-print.lua]
   footer: context align(right, text(size: 7.97pt)[CV – Maswood – #counter(page).display("1 of 1", both: true)]),
 )
 #set text(size: 9.963pt, lang: "en", hyphenate: true)
-#set par(justify: true, leading: 5.1pt, spacing: 7.55pt)
+#set par(justify: true, leading: 6.5pt, spacing: 7.55pt)
 #show link: set text(fill: rgb("#0000ff"))
 
 // The reference uses one centered contact line per row and a full-width hairline.
@@ -41,7 +41,12 @@ filters: [_cv-print.lua]
   grid(
     columns: (80.64pt, 1fr), column-gutter: 15.84pt,
     align(right + top, par(justify: false, text(hyphenate: false, smallcaps(label)))),
-    entries,
+    if label == [References] or label == "References" {
+      set par(spacing: 13pt)
+      entries
+    } else {
+      entries
+    },
   ),
 )
 #let dated(title, date, ..rest) = block(
