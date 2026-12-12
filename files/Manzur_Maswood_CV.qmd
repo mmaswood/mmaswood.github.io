@@ -15,7 +15,7 @@ filters: [_cv-print.lua]
 #set document(title: "Manzur H. Maswood – Curriculum Vitae", author: "Manzur H. Maswood")
 #set page(
   paper: "us-letter",
-  margin: (x: 51.84pt, top: 54.55pt, bottom: 51.84pt),
+  margin: (left: 44.64pt, right: 59.04pt, top: 54.55pt, bottom: 51.84pt),
   footer-descent: 47%,
   footer: context align(right, text(size: 7.97pt)[CV – Maswood – #counter(page).display("1 of 1", both: true)]),
 )
@@ -54,7 +54,7 @@ filters: [_cv-print.lua]
   {
     set par(spacing: 0pt)
     grid(columns: (1fr, auto), column-gutter: 8pt, align: (left + top, right + top),
-    title, text(hyphenate: false, date))
+    title, text(size: 9.5pt, weight: "bold", hyphenate: false, date))
     if rest.pos().len() > 0 {
       v(5.1pt)
       rest.pos().first()
