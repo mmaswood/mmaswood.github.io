@@ -2,6 +2,7 @@
 project:
   type: website
   output-dir: docs
+  post-render: _portrait.lua
   render:
     - index.qmd
     - research.qmd
@@ -11,7 +12,7 @@ project:
     - files/Manzur_Maswood_CV.qmd
     - 404.qmd
   resources:
-    - "images/favicon.jpg"
+    - "images/favicon.png"
     - "images/portrait.jpg"
     - "CNAME"
 
