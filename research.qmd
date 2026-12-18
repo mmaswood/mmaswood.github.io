@@ -17,7 +17,7 @@ My research examines how social and cultural differences shape political attitud
 
 Bridging political communication and science communication, I seek to explain how social divisions become consequential for political polarization, the acceptance and contestation of institutional authority, and public engagement with science.
 
-My research program develops across three interconnected areas:
+My research program spans four interconnected areas:
 
 ::: {.research-area}
 
@@ -51,7 +51,23 @@ I also examine how political elites, media organizations, and scientific institu
 
 ::: {.research-area}
 
-### 3. Science as a Brand
+### 3. Health Attitudes and Behavior
+
+**Political Orientations, Health Information, and Public Health Responses**
+
+This area examines how political identities, social and cultural differences, and communication environments shape health-related attitudes, decisions, and behaviors.
+
+I investigate how anti-establishment orientations, including populism, anti-intellectualism, and Do Your Own Research (DYOR) beliefs, influence how people evaluate health information, respond to public health recommendations, and consider alternative health practices.
+
+I am particularly interested in the conditions under which skepticism toward health and scientific institutions translates into individual health decisions, support for or opposition to public health policies, and collective action challenging institutional recommendations.
+
+My current research examines these dynamics in the contexts of infectious disease outbreaks, vaccination, and health and wellness information.
+
+:::
+
+::: {.research-area}
+
+### 4. Science as a Brand
 
 **Public Perceptions, Engagement, and Emerging Technologies**
 

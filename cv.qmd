@@ -140,7 +140,7 @@ mobile.addEventListener('change', loadMobileCV);
 
 **Broad Areas**: Political Communication; Science Communication; Health Communication
 
-**Substantive Interests**: Social Divisions & Grievances; Institutional Authority & Legitimacy; Communication & Opinion Formation; Science Perceptions & Engagement
+**Substantive Interests**: Social Divisions & Grievances; Institutional Authority & Legitimacy; Communication & Opinion Formation; Science Perceptions & Engagement; Health Attitudes and Behaviors
 
 **Methodological Interests**: Survey Research; Experiments; Psychometric Scale Development; Structural Equation Modeling; Computational Text Analysis
 
