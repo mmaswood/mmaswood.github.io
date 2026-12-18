@@ -706,3 +706,161 @@ button:focus-visible {
 .quarto-about-trestles .about-entity .about-links {
   margin-top: 0.5rem !important;
 }
+
+/* maswood.study | Automatic dark mode
+   Append this whole block to the end of the project's styles.css.
+   The existing colors stay in effect for light mode and print. */
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --site-page: #141a21;
+    --site-surface: #1c2631;
+    --site-hover: #26394c;
+    --site-text: #dae2eb;
+    --site-heading: #f0f5fc;
+    --site-muted: #b3c1d1;
+    --site-link: #99ccff;
+    --site-link-hover: #cce6ff;
+    --site-rule: #3b4b5d;
+    --site-outline: #70869f;
+    --site-accent: #73a8db;
+
+    /* Let Quarto's Bootstrap components use the same palette. */
+    --bs-body-bg: var(--site-page);
+    --bs-body-color: var(--site-text);
+    --bs-heading-color: var(--site-heading);
+    --bs-emphasis-color: var(--site-heading);
+    --bs-secondary-color: var(--site-muted);
+    --bs-border-color: var(--site-rule);
+    --bs-link-color: var(--site-link);
+    --bs-link-hover-color: var(--site-link-hover);
+  }
+
+  html, body {
+    color: var(--site-text);
+    background-color: var(--site-page);
+  }
+
+  body :is(h1, h2, h3, h4, h5, h6),
+  .subtitle strong,
+  .research-pillar strong,
+  .research-area h3,
+  .dissertation-summary h3,
+  .teaching-pillar strong,
+  .journal-article > p:first-child,
+  .working-paper > p:first-child {
+    color: var(--site-heading);
+  }
+
+  body a { color: var(--site-link); }
+  body a:is(:hover, :focus-visible) { color: var(--site-link-hover); }
+  a:focus-visible, button:focus-visible { outline-color: var(--site-link); }
+
+  /* Header, mobile menu and footer */
+  body .navbar,
+  body .quarto-secondary-nav,
+  body .nav-footer {
+    background-color: var(--site-surface) !important;
+    border-color: var(--site-rule);
+  }
+
+  .navbar .navbar-brand,
+  .navbar .navbar-title,
+  .navbar .navbar-nav .nav-link,
+  .navbar .navbar-toggler,
+  .quarto-secondary-nav .quarto-btn-toggle {
+    color: var(--site-heading) !important;
+  }
+
+  .navbar .navbar-nav .nav-link:is(.active, :hover, :focus-visible),
+  .navbar .navbar-brand:hover .navbar-title {
+    color: var(--site-link) !important;
+  }
+
+  .navbar .navbar-toggler { border-color: var(--site-outline); }
+  .navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23dae2eb' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+
+  body .nav-footer,
+  body .nav-footer p,
+  body .nav-footer-center {
+    color: var(--site-muted) !important;
+  }
+
+  /* Profile, research, publications and teaching */
+  body .subtitle,
+  .research-area > p:first-of-type,
+  .research-project em,
+  .journal-article em,
+  .working-paper em,
+  .conference-paper em,
+  .conference-paper p:last-child,
+  .teaching-course em,
+  .teaching-course p:nth-of-type(3) {
+    color: var(--site-muted);
+  }
+
+  .research-project h3,
+  .teaching-course > p:first-child { color: var(--site-link); }
+
+  .research-pillar,
+  .teaching-pillar,
+  .journal-article,
+  .dissertation-summary { border-left-color: var(--site-accent); }
+
+  .dissertation-summary,
+  .teaching-interests li {
+    color: var(--site-text);
+    background-color: var(--site-surface);
+  }
+
+  div.quarto-about-trestles > .about-contents,
+  .teaching-interests li,
+  .research-area,
+  .research-project,
+  .working-paper,
+  .conference-paper,
+  .teaching-course,
+  .cv-viewer,
+  hr { border-color: var(--site-rule); }
+
+  /* In-page navigation */
+  body nav#TOC .nav-link {
+    color: var(--site-muted) !important;
+    border-color: var(--site-rule) !important;
+  }
+
+  body nav#TOC .nav-link:is(.active, :hover, :focus-visible) {
+    color: var(--site-link) !important;
+    border-color: var(--site-accent) !important;
+  }
+
+  /* Profile links and CV controls. The PDF itself keeps its print design. */
+  div.quarto-about-trestles .about-entity .about-links a.about-link,
+  a.cv-open {
+    color: var(--site-link);
+    background-color: var(--site-surface);
+    border-color: var(--site-outline);
+  }
+
+  div.quarto-about-trestles .about-entity .about-links a.about-link:is(:hover, :focus-visible),
+  a.cv-open:is(:hover, :focus-visible) {
+    color: var(--site-heading);
+    background-color: var(--site-hover);
+    border-color: var(--site-link);
+  }
+
+  a.cv-download {
+    color: var(--site-page);
+    background-color: var(--site-link);
+    border-color: var(--site-link);
+  }
+
+  a.cv-download:is(:hover, :focus-visible) {
+    color: var(--site-page);
+    background-color: var(--site-link-hover);
+    border-color: var(--site-link-hover);
+  }
+}
