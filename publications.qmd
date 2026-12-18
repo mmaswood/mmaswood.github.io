@@ -18,7 +18,7 @@ toc-depth: 2
 
 ::: {.journal-article}
 
-**Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Framing Strategies Used by Fox News to Dismiss Climate Change Over 24 Years**
+Hoax, Fraud, Scam, or Lie: A Corpus Analysis of Framing Strategies Used by Fox News to Dismiss Climate Change Over 24 Years
 
 Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
@@ -32,7 +32,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Scientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak**
+Scientific Authority Under Challenge: Partisanship and Legitimacy-Questioning Orientations in Public Responses to a Post-COVID U.S. Measles Outbreak
 
 **Maswood, M. H.**, Chinn, S., Hasell, A., Wellman, M. A., & Hiaeshutter-Rice, D.
 
@@ -42,7 +42,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Science as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention**
+Science as a Brand: How Publics Attach Functional, Experiential, and Symbolic Meanings to Science across Political Orientations and Media Attention
 
 **Maswood, M. H.**, Newman, T. P., & Beets, B.
 
@@ -54,7 +54,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**The Social and Communicative Foundations of Science-Related Populism: Evidence from the 2026 U.S. Midterm Elections**
+The Social and Communicative Foundations of Science-Related Populism: Evidence from the 2026 U.S. Midterm Elections
 
 **Maswood, M. H.**, & Xenos, M. A.
 
@@ -64,7 +64,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Who Counts as the Elite? Mapping the Targets of Populist Rhetoric in U.S. Electoral Campaigns**
+Who Counts as the Elite? Mapping the Targets of Populist Rhetoric in U.S. Electoral Campaigns
 
 **Maswood, M. H.**, & Xenos, M. A.
 
@@ -74,7 +74,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Dismal Science? Skepticism of Experts and Collective Challenges to the Legitimacy of Scientific Authority**
+Dismal Science? Skepticism of Experts and Collective Challenges to the Legitimacy of Scientific Authority
 
 **Maswood, M. H.**, Xenos, M. A., & Chinn, S.
 
@@ -84,7 +84,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Measuring Inequality-Based Science Mistrust: A Psychometric Validation and Identity-Based Comparisons**
+Measuring Inequality-Based Science Mistrust: A Psychometric Validation and Identity-Based Comparisons
 
 **Maswood, M. H.**, Xenos, M. A., Williamson, L. D., & Newman, T. P.
 
@@ -94,7 +94,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Constructing the Science Brand: Media Representations of human gene editing and Human Brain Organoids**
+Constructing the Science Brand: Media Representations of human gene editing and Human Brain Organoids
 
 **Maswood, M. H.**, & Newman, T. P.
 
@@ -104,7 +104,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Forms of Public Engagement with Science: The Roles of Science Interest, Political Interest, News Attention, Trust in Science, and Party Identification**
+Forms of Public Engagement with Science: The Roles of Science Interest, Political Interest, News Attention, Trust in Science, and Party Identification
 
 **Maswood, M. H.**, Xenos, M. A., & Newman, T. P.
 
@@ -114,7 +114,7 @@ Pei, J., Vu, H. T., Wu, Y., & **Maswood, M. H.** (2026).
 
 ::: {.journal-article}
 
-**Expecting Solutions from Science: Functional, Experiential, and Symbolic Perceptions of Science and Environmental Problem-Solving**
+Expecting Solutions from Science: Functional, Experiential, and Symbolic Perceptions of Science and Environmental Problem-Solving
 
 **Maswood, M. H.**, & Newman, T. P.
 
