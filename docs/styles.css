@@ -1,56 +1,158 @@
-/* Academic website — styles.css
-   Desktop profile layout, page styling, mobile responsiveness,
-   accessibility and portrait layout stability. */
+/* Manzur H. Maswood | maswood.study
+   Site-wide styles for Quarto. Edit the two palettes below to change colors.
+   Light colors also apply to print. Only screens follow the device setting. */
 
-/* Website typography */
+/* 1. Colors -------------------------------------------------------------- */
+
+:root {
+  --site-page: #ffffff;
+  --site-surface: #f5f7f9;
+  --site-hover: #f0f4f8;
+  --site-text: #333333;
+  --site-heading: #243447;
+  --site-muted: #596574;
+  --site-footer: #595959;
+  --site-link: #285781;
+  --site-accent: var(--site-link);
+  --site-rule: #dce1e6;
+  --site-divider: #e5e8eb;
+  --site-nav-border: #e5e5e5;
+  --site-outline: #d3dbe3;
+  --site-label: var(--site-heading);
+  --site-download-hover: var(--site-heading);
+  --site-open-bg: var(--site-page);
+}
+
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --site-page: #141a21;
+    --site-surface: #1c2631;
+    --site-hover: #26394c;
+    --site-text: #dae2eb;
+    --site-heading: #f0f5fc;
+    --site-muted: #b3c1d1;
+    --site-footer: var(--site-muted);
+    --site-link: #99ccff;
+    --site-link-hover: #cce6ff;
+    --site-accent: #73a8db;
+    --site-rule: #3b4b5d;
+    --site-divider: var(--site-rule);
+    --site-nav-border: var(--site-rule);
+    --site-outline: #70869f;
+    --site-label: var(--site-text);
+    --site-download-hover: var(--site-link-hover);
+    --site-open-bg: var(--site-surface);
+
+    /* Quarto and Bootstrap use these variables for built-in components. */
+    --bs-body-bg: var(--site-page);
+    --bs-body-color: var(--site-text);
+    --bs-heading-color: var(--site-heading);
+    --bs-emphasis-color: var(--site-heading);
+    --bs-secondary-color: var(--site-muted);
+    --bs-border-color: var(--site-rule);
+    --bs-link-color: var(--site-link);
+    --bs-link-hover-color: var(--site-link-hover);
+  }
+
+  /* These Quarto elements have their own light theme rules. */
+  html {
+    color: var(--site-text);
+    background-color: var(--site-page);
+  }
+
+  body :is(h1, h2, h3, h4, h5, h6) {
+    color: var(--site-heading);
+  }
+
+  body a {
+    color: var(--site-link);
+  }
+
+  body a:is(:hover, :focus-visible) {
+    color: var(--site-link-hover);
+  }
+
+  body .navbar,
+  body .quarto-secondary-nav,
+  body .nav-footer {
+    background-color: var(--site-surface) !important;
+    border-color: var(--site-rule);
+  }
+
+  .navbar .navbar-brand,
+  .navbar .navbar-title,
+  .navbar .navbar-nav .nav-link,
+  .navbar .navbar-toggler,
+  .quarto-secondary-nav .quarto-btn-toggle {
+    color: var(--site-heading) !important;
+  }
+
+  .navbar .navbar-nav .nav-link:is(.active, :hover, :focus-visible),
+  .navbar .navbar-brand:hover .navbar-title {
+    color: var(--site-link) !important;
+  }
+
+  .navbar .navbar-toggler {
+    border-color: var(--site-outline);
+  }
+
+  .navbar .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23dae2eb' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  }
+
+  body nav#TOC .nav-link {
+    color: var(--site-muted) !important;
+    border-color: var(--site-rule) !important;
+  }
+
+  body nav#TOC .nav-link:is(.active, :hover, :focus-visible) {
+    color: var(--site-link) !important;
+    border-color: var(--site-accent) !important;
+  }
+
+  div.quarto-about-trestles .about-entity .about-links a.about-link {
+    color: var(--site-link);
+    background-color: var(--site-surface);
+    border-color: var(--site-outline);
+  }
+
+  div.quarto-about-trestles .about-entity .about-links a.about-link:is(:hover, :focus-visible),
+  a.cv-open:is(:hover, :focus-visible) {
+    color: var(--site-heading);
+    background-color: var(--site-hover);
+    border-color: var(--site-link);
+  }
+
+  a.cv-download:is(:hover, :focus-visible) {
+    color: var(--site-page);
+    background-color: var(--site-download-hover);
+    border-color: var(--site-download-hover);
+  }
+
+  .dissertation-summary {
+    color: var(--site-text);
+  }
+
+  hr {
+    border-color: var(--site-rule);
+  }
+}
+
+/* 2. Typography and accessibility ----------------------------------------- */
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 
-               "Segoe UI", Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
   font-size: 17px;
   line-height: 1.7;
-  color: #333333;
-  background-color: #ffffff;
+  color: var(--site-text);
+  background-color: var(--site-page);
 }
-
-/* Headings */
 
 h1, h2, h3 {
-  color: #243447;
+  color: var(--site-heading);
   font-weight: 600;
 }
-
-.nav-link {
-  font-size: 16px;
-}
-
-/* Hyperlinks */
-
-a {
-  color: #285781;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* Footer */
-
-.nav-footer {
-  font-size: 13px;
-  color: #595959;
-}
-
-/* Accessibility: improve footer text contrast */
-.nav-footer,
-.nav-footer p,
-.nav-footer-center,
-.nav-footer-center p {
-  color: #595959 !important;
-}
-
-/* Section headings */
 
 h2 {
   font-size: 1.45rem;
@@ -59,50 +161,110 @@ h2 {
   margin-bottom: 0.8rem;
 }
 
-/* Paragraph spacing */
-
 p {
   margin-bottom: 1.1rem;
 }
 
-/* Academic position and institutional affiliation */
-
 .subtitle {
   font-size: 1rem;
-  color: #596574;
+  color: var(--site-muted);
   line-height: 1.7;
   margin-top: 0.5rem;
 }
 
 .subtitle strong {
   font-weight: 600;
-  color: #243447;
+  color: var(--site-heading);
 }
 
-/* Research agenda dimensions */
-
-.research-pillar {
-  border-left: 3px solid #285781;
-  padding-left: 1rem;
-  margin-top: 1.2rem;
-  margin-bottom: 1.4rem;
+a {
+  color: var(--site-link);
+  text-decoration: none;
 }
 
-.research-pillar p {
-  margin-bottom: 0.4rem;
+a:hover {
+  text-decoration: underline;
 }
 
-.research-pillar p:last-child {
-  margin-bottom: 0;
+img {
+  max-width: 100%;
 }
 
-.research-pillar strong {
-  color: #243447;
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--site-link);
+  outline-offset: 3px;
+}
+
+/* 3. Navigation and footer ------------------------------------------------ */
+
+.nav-link {
+  font-size: 16px;
+}
+
+.navbar {
+  border-bottom: 1px solid var(--site-nav-border);
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+}
+
+.navbar-title {
+  font-size: 1.15rem;
   font-weight: 600;
-  font-size: 1.05rem;
+  color: var(--site-heading);
 }
 
-/* Academic homepage layout */
+.navbar .nav-link {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--site-heading);
+  padding-left: 0.85rem;
+  padding-right: 0.85rem;
+}
+
+.navbar .nav-link.active {
+  color: var(--site-link);
+  font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+  color: var(--site-link);
+  text-decoration: none;
+}
+
+.navbar .navbar-container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+#TOC {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+#TOC .nav-link {
+  color: var(--site-muted);
+}
+
+#TOC .nav-link.active {
+  color: var(--site-link);
+  font-weight: 500;
+}
+
+.nav-footer {
+  font-size: 13px;
+}
+
+.nav-footer,
+.nav-footer p,
+.nav-footer-center,
+.nav-footer-center p {
+  color: var(--site-footer) !important;
+}
+
+/* 4. Homepage ------------------------------------------------------------- */
 
 .quarto-about-trestles {
   padding-top: 2rem;
@@ -112,10 +274,8 @@ p {
   margin-right: auto;
 }
 
-/* Desktop column layout */
-
+/* Desktop profile and content columns */
 @media (min-width: 992px) {
-
   div.quarto-about-trestles {
     display: grid;
     grid-template-columns: minmax(340px, 35%) minmax(0, 1fr);
@@ -143,25 +303,33 @@ p {
     min-width: 0;
     margin: 0;
     padding: 0 0 0 1.75rem;
-    border-left: 1px solid #dce1e6;
+    border-left: 1px solid var(--site-rule);
   }
-
 }
-
-/* Profile name */
 
 .quarto-about-trestles .about-entity h1 {
   font-size: 1.9rem;
 }
-
-/* Profile subtitle */
 
 .quarto-about-trestles .subtitle {
   font-size: 0.95rem;
   line-height: 1.7;
 }
 
-/* Academic profile links */
+/* Reserve a square for the portrait while the image loads. */
+.quarto-about-trestles .about-image {
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
+}
+
+.quarto-about-trestles .about-entity #title-block-header {
+  margin-bottom: 0.5rem !important;
+}
+
+.quarto-about-trestles .about-entity .about-links {
+  margin-top: 0.5rem !important;
+}
 
 .quarto-about-trestles .about-links {
   display: grid;
@@ -172,8 +340,6 @@ p {
   margin: 0.5rem auto 0;
 }
 
-/* Individual profile link */
-
 .quarto-about-trestles .about-link {
   display: flex;
   align-items: center;
@@ -181,9 +347,9 @@ p {
   gap: 6px;
   margin: 0;
   padding: 7px 10px;
-  border: 1px solid #d3dbe3;
+  border: 1px solid var(--site-outline);
   border-radius: 4px;
-  color: #285781;
+  color: var(--site-link);
   background-color: transparent;
   font-size: 0.82rem;
   font-weight: 500;
@@ -192,100 +358,62 @@ p {
   transition: all 0.2s ease;
 }
 
-/* Hover effect */
-
 .quarto-about-trestles .about-link:hover {
-  background-color: #f0f4f8;
-  border-color: #285781;
-  color: #243447;
+  background-color: var(--site-hover);
+  border-color: var(--site-link);
+  color: var(--site-heading);
   text-decoration: none;
 }
-
-/* Profile link icons */
 
 .quarto-about-trestles .about-link i {
   font-size: 0.95rem;
 }
 
-/* Main website navigation */
-
-.navbar {
-  border-bottom: 1px solid #e5e5e5;
-  padding-top: 0.85rem;
-  padding-bottom: 0.85rem;
+.research-pillar {
+  border-left: 3px solid var(--site-accent);
+  padding-left: 1rem;
+  margin-top: 1.2rem;
+  margin-bottom: 1.4rem;
 }
 
-/* Website name */
+.research-pillar p {
+  margin-bottom: 0.4rem;
+}
 
-.navbar-title {
-  font-size: 1.15rem;
+.research-pillar p:last-child {
+  margin-bottom: 0;
+}
+
+.research-pillar strong {
+  color: var(--site-heading);
   font-weight: 600;
-  color: #243447;
+  font-size: 1.05rem;
 }
 
-/* Navigation links */
-
-.navbar .nav-link {
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: #243447;
-  padding-left: 0.85rem;
-  padding-right: 0.85rem;
-}
-
-/* Active page */
-
-.navbar .nav-link.active {
-  color: #285781;
-  font-weight: 600;
-}
-
-/* Navigation hover effect */
-
-.navbar .nav-link:hover {
-  color: #285781;
-  text-decoration: none;
-}
-
-/* Align header with main website content */
-
-.navbar .navbar-container {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  width: 100%;
-}
-
-/* ==========================
-   RESEARCH PAGE
-   ========================== */
-
-/* Research program areas */
+/* 5. Research ------------------------------------------------------------- */
 
 .research-area {
   margin-top: 2rem;
   margin-bottom: 2rem;
   padding-bottom: 1.5rem;
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid var(--site-divider);
 }
 
 .research-area h3 {
   font-size: 1.3rem;
   font-weight: 600;
-  color: #243447;
+  color: var(--site-heading);
   margin-bottom: 0.5rem;
 }
 
 .research-area > p:first-of-type {
-  color: #596574;
+  color: var(--site-muted);
   margin-bottom: 1.2rem;
 }
 
-/* Dissertation section */
-
 .dissertation-summary {
-  background-color: #f5f7f9;
-  border-left: 3px solid #285781;
+  background-color: var(--site-surface);
+  border-left: 3px solid var(--site-accent);
   padding: 1.5rem;
   margin-top: 1.2rem;
   margin-bottom: 2rem;
@@ -294,22 +422,20 @@ p {
 
 .dissertation-summary h3 {
   font-size: 1.25rem;
-  color: #243447;
+  color: var(--site-heading);
   margin-top: 0;
   margin-bottom: 1rem;
 }
-
-/* Current research projects */
 
 .research-project {
   padding-top: 1rem;
   padding-bottom: 1rem;
   margin-bottom: 0.75rem;
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid var(--site-divider);
 }
 
 .research-project h3 {
-  color: #285781;
+  color: var(--site-link);
   font-size: 1.2rem;
   font-weight: 600;
   margin-top: 0;
@@ -321,33 +447,13 @@ p {
 }
 
 .research-project em {
-  color: #596574;
+  color: var(--site-muted);
 }
 
-/* Page table of contents */
-
-#TOC {
-  font-size: 0.85rem;
-  line-height: 1.5;
-}
-
-#TOC .nav-link {
-  color: #596574;
-}
-
-#TOC .nav-link.active {
-  color: #285781;
-  font-weight: 500;
-}
-
-/* ==========================
-   PUBLICATIONS PAGE
-   ========================== */
-
-/* Published journal articles */
+/* 6. Publications --------------------------------------------------------- */
 
 .journal-article {
-  border-left: 3px solid #285781;
+  border-left: 3px solid var(--site-accent);
   padding-left: 1.2rem;
   margin-top: 1.2rem;
   margin-bottom: 2rem;
@@ -360,11 +466,11 @@ p {
 .journal-article > p:first-child {
   font-size: 1.1rem;
   line-height: 1.5;
-  color: #243447;
+  color: var(--site-heading);
 }
 
 .journal-article em {
-  color: #596574;
+  color: var(--site-muted);
 }
 
 .journal-article a {
@@ -372,13 +478,11 @@ p {
   font-weight: 500;
 }
 
-/* Working papers */
-
 .working-paper {
   padding-top: 0.8rem;
   padding-bottom: 1rem;
   margin-bottom: 0.8rem;
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid var(--site-divider);
 }
 
 .working-paper p {
@@ -386,21 +490,19 @@ p {
 }
 
 .working-paper > p:first-child {
-  color: #243447;
+  color: var(--site-heading);
   font-size: 1.05rem;
 }
 
 .working-paper em {
-  color: #596574;
+  color: var(--site-muted);
   font-size: 0.9rem;
 }
-
-/* Conference presentations */
 
 .conference-paper {
   padding: 0.75rem 0 1rem;
   margin-bottom: 0.6rem;
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid var(--site-divider);
 }
 
 .conference-paper p {
@@ -408,30 +510,26 @@ p {
 }
 
 .conference-paper em {
-  color: #596574;
+  color: var(--site-muted);
 }
 
 .conference-paper p:last-child {
   font-size: 0.85rem;
-  color: #596574;
+  color: var(--site-muted);
   margin-bottom: 0;
 }
 
-/* ==========================
-   TEACHING PAGE
-   ========================== */
-
-/* Teaching philosophy pillars */
+/* 7. Teaching ------------------------------------------------------------- */
 
 .teaching-pillar {
-  border-left: 3px solid #285781;
+  border-left: 3px solid var(--site-accent);
   padding-left: 1.1rem;
   margin-top: 1.3rem;
   margin-bottom: 1.5rem;
 }
 
 .teaching-pillar strong {
-  color: #243447;
+  color: var(--site-heading);
   font-size: 1.08rem;
   font-weight: 600;
 }
@@ -444,8 +542,6 @@ p {
   margin-bottom: 0;
 }
 
-/* Teaching interest labels */
-
 .teaching-interests ul {
   display: flex;
   flex-wrap: wrap;
@@ -457,26 +553,24 @@ p {
 }
 
 .teaching-interests li {
-  background-color: #f5f7f9;
-  border: 1px solid #dce1e6;
+  background-color: var(--site-surface);
+  border: 1px solid var(--site-rule);
   border-radius: 4px;
   padding: 6px 12px;
-  color: #243447;
+  color: var(--site-label);
   font-size: 0.88rem;
 }
-
-/* Individual teaching assignments */
 
 .teaching-course {
   padding-top: 0.8rem;
   padding-bottom: 1.2rem;
   margin-bottom: 0.8rem;
-  border-bottom: 1px solid #e5e8eb;
+  border-bottom: 1px solid var(--site-divider);
 }
 
 .teaching-course > p:first-child {
   font-size: 1.1rem;
-  color: #285781;
+  color: var(--site-link);
   line-height: 1.5;
 }
 
@@ -485,7 +579,7 @@ p {
 }
 
 .teaching-course em {
-  color: #596574;
+  color: var(--site-muted);
   font-size: 0.92rem;
 }
 
@@ -495,19 +589,16 @@ p {
 
 .teaching-course p:nth-of-type(3) {
   font-size: 0.88rem;
-  color: #596574;
+  color: var(--site-muted);
 }
 
 .teaching-course p:last-child {
   margin-bottom: 0;
 }
 
-/* ==========================
-   CURRICULUM VITAE PAGE
-   ========================== */
+/* 8. Curriculum vitae ----------------------------------------------------- */
 
-/* CV action buttons */
-
+/* The embedded and downloadable PDF retain their own formatting. */
 .cv-actions {
   display: flex;
   flex-wrap: wrap;
@@ -517,39 +608,11 @@ p {
   margin-bottom: 1.5rem;
 }
 
-/* Download button */
-
-.cv-download {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background-color: #285781;
-  border: 1px solid #285781;
-  color: #ffffff;
-  padding: 10px 18px;
-  border-radius: 4px;
-  font-size: 0.92rem;
-  font-weight: 500;
-  text-decoration: none;
-  transition: all 0.2s ease;
-}
-
-.cv-download:hover {
-  background-color: #243447;
-  border-color: #243447;
-  color: #ffffff;
-  text-decoration: none;
-}
-
-/* Open in new tab button */
-
+.cv-download,
 .cv-open {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: #ffffff;
-  border: 1px solid #d3dbe3;
-  color: #285781;
   padding: 10px 18px;
   border-radius: 4px;
   font-size: 0.92rem;
@@ -558,18 +621,35 @@ p {
   transition: all 0.2s ease;
 }
 
-.cv-open:hover {
-  background-color: #f0f4f8;
-  border-color: #285781;
+.cv-download {
+  color: var(--site-page);
+  background-color: var(--site-link);
+  border: 1px solid var(--site-link);
+}
+
+.cv-download:hover {
+  color: var(--site-page);
+  background-color: var(--site-download-hover);
+  border-color: var(--site-download-hover);
   text-decoration: none;
 }
 
-/* Embedded PDF viewer */
+.cv-open {
+  color: var(--site-link);
+  background-color: var(--site-open-bg);
+  border: 1px solid var(--site-outline);
+}
+
+.cv-open:hover {
+  background-color: var(--site-hover);
+  border-color: var(--site-link);
+  text-decoration: none;
+}
 
 .cv-viewer {
   width: 100%;
   margin-bottom: 2rem;
-  border: 1px solid #dce1e6;
+  border: 1px solid var(--site-rule);
   border-radius: 5px;
   overflow: hidden;
 }
@@ -581,32 +661,9 @@ p {
   border: none;
 }
 
-/* Mobile layout */
-
-@media (max-width: 767px) {
-
-  .cv-actions {
-    gap: 8px;
-  }
-
-  .cv-viewer {
-    display: none;
-  }
-
-  .cv-download,
-  .cv-open {
-    font-size: 0.85rem;
-    padding: 8px 12px;
-  }
-
-}
-
-/* ==========================
-   MOBILE RESPONSIVENESS
-   ========================== */
+/* 9. Responsive layouts --------------------------------------------------- */
 
 @media (max-width: 991.98px) {
-
   .quarto-about-trestles {
     display: flex;
     flex-direction: column;
@@ -629,22 +686,35 @@ p {
     padding: 1.5rem 0 0;
     margin: 0;
     border-left: none;
-    border-top: 1px solid #dce1e6;
+    border-top: 1px solid var(--site-rule);
   }
 
   .quarto-about-trestles .about-image {
     max-width: 220px;
-    height: auto;
   }
 
   .quarto-about-trestles .about-entity h1 {
     font-size: 1.75rem;
   }
+}
 
+@media (max-width: 767px) {
+  .cv-actions {
+    gap: 8px;
+  }
+
+  .cv-viewer {
+    display: none;
+  }
+
+  .cv-download,
+  .cv-open {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+  }
 }
 
 @media (max-width: 576px) {
-
   body {
     font-size: 17px;
     line-height: 1.6;
@@ -669,198 +739,5 @@ p {
 
   .dissertation-summary {
     padding: 1rem;
-  }
-
-  .quarto-about-trestles .about-links {
-    max-width: 300px;
-  }
-
-}
-
-/* Prevent oversized media */
-
-img {
-  max-width: 100%;
-}
-
-/* Keyboard accessibility */
-
-a:focus-visible,
-button:focus-visible {
-  outline: 2px solid #285781;
-  outline-offset: 3px;
-}
-
-/* Prevent layout shifts while the portrait loads */
-.quarto-about-trestles .about-image {
-  aspect-ratio: 1 / 1;
-  height: auto;
-  object-fit: cover;
-}
-
-/* Reduce spacing between affiliation and profile links */
-.quarto-about-trestles .about-entity #title-block-header {
-  margin-bottom: 0.5rem !important;
-}
-
-.quarto-about-trestles .about-entity .about-links {
-  margin-top: 0.5rem !important;
-}
-
-/* maswood.study | Automatic dark mode
-   Append this whole block to the end of the project's styles.css.
-   The existing colors stay in effect for light mode and print. */
-
-@media screen and (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --site-page: #141a21;
-    --site-surface: #1c2631;
-    --site-hover: #26394c;
-    --site-text: #dae2eb;
-    --site-heading: #f0f5fc;
-    --site-muted: #b3c1d1;
-    --site-link: #99ccff;
-    --site-link-hover: #cce6ff;
-    --site-rule: #3b4b5d;
-    --site-outline: #70869f;
-    --site-accent: #73a8db;
-
-    /* Let Quarto's Bootstrap components use the same palette. */
-    --bs-body-bg: var(--site-page);
-    --bs-body-color: var(--site-text);
-    --bs-heading-color: var(--site-heading);
-    --bs-emphasis-color: var(--site-heading);
-    --bs-secondary-color: var(--site-muted);
-    --bs-border-color: var(--site-rule);
-    --bs-link-color: var(--site-link);
-    --bs-link-hover-color: var(--site-link-hover);
-  }
-
-  html, body {
-    color: var(--site-text);
-    background-color: var(--site-page);
-  }
-
-  body :is(h1, h2, h3, h4, h5, h6),
-  .subtitle strong,
-  .research-pillar strong,
-  .research-area h3,
-  .dissertation-summary h3,
-  .teaching-pillar strong,
-  .journal-article > p:first-child,
-  .working-paper > p:first-child {
-    color: var(--site-heading);
-  }
-
-  body a { color: var(--site-link); }
-  body a:is(:hover, :focus-visible) { color: var(--site-link-hover); }
-  a:focus-visible, button:focus-visible { outline-color: var(--site-link); }
-
-  /* Header, mobile menu and footer */
-  body .navbar,
-  body .quarto-secondary-nav,
-  body .nav-footer {
-    background-color: var(--site-surface) !important;
-    border-color: var(--site-rule);
-  }
-
-  .navbar .navbar-brand,
-  .navbar .navbar-title,
-  .navbar .navbar-nav .nav-link,
-  .navbar .navbar-toggler,
-  .quarto-secondary-nav .quarto-btn-toggle {
-    color: var(--site-heading) !important;
-  }
-
-  .navbar .navbar-nav .nav-link:is(.active, :hover, :focus-visible),
-  .navbar .navbar-brand:hover .navbar-title {
-    color: var(--site-link) !important;
-  }
-
-  .navbar .navbar-toggler { border-color: var(--site-outline); }
-  .navbar .navbar-toggler-icon {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='%23dae2eb' stroke-linecap='round' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
-  }
-
-  body .nav-footer,
-  body .nav-footer p,
-  body .nav-footer-center {
-    color: var(--site-muted) !important;
-  }
-
-  /* Profile, research, publications and teaching */
-  body .subtitle,
-  .research-area > p:first-of-type,
-  .research-project em,
-  .journal-article em,
-  .working-paper em,
-  .conference-paper em,
-  .conference-paper p:last-child,
-  .teaching-course em,
-  .teaching-course p:nth-of-type(3) {
-    color: var(--site-muted);
-  }
-
-  .research-project h3,
-  .teaching-course > p:first-child { color: var(--site-link); }
-
-  .research-pillar,
-  .teaching-pillar,
-  .journal-article,
-  .dissertation-summary { border-left-color: var(--site-accent); }
-
-  .dissertation-summary,
-  .teaching-interests li {
-    color: var(--site-text);
-    background-color: var(--site-surface);
-  }
-
-  div.quarto-about-trestles > .about-contents,
-  .teaching-interests li,
-  .research-area,
-  .research-project,
-  .working-paper,
-  .conference-paper,
-  .teaching-course,
-  .cv-viewer,
-  hr { border-color: var(--site-rule); }
-
-  /* In-page navigation */
-  body nav#TOC .nav-link {
-    color: var(--site-muted) !important;
-    border-color: var(--site-rule) !important;
-  }
-
-  body nav#TOC .nav-link:is(.active, :hover, :focus-visible) {
-    color: var(--site-link) !important;
-    border-color: var(--site-accent) !important;
-  }
-
-  /* Profile links and CV controls. The PDF itself keeps its print design. */
-  div.quarto-about-trestles .about-entity .about-links a.about-link,
-  a.cv-open {
-    color: var(--site-link);
-    background-color: var(--site-surface);
-    border-color: var(--site-outline);
-  }
-
-  div.quarto-about-trestles .about-entity .about-links a.about-link:is(:hover, :focus-visible),
-  a.cv-open:is(:hover, :focus-visible) {
-    color: var(--site-heading);
-    background-color: var(--site-hover);
-    border-color: var(--site-link);
-  }
-
-  a.cv-download {
-    color: var(--site-page);
-    background-color: var(--site-link);
-    border-color: var(--site-link);
-  }
-
-  a.cv-download:is(:hover, :focus-visible) {
-    color: var(--site-page);
-    background-color: var(--site-link-hover);
-    border-color: var(--site-link-hover);
   }
 }
