@@ -15,7 +15,7 @@ filters: [_cv-print.lua]
 #set document(title: "Manzur H. Maswood – Curriculum Vitae", author: "Manzur H. Maswood")
 #set page(
   paper: "us-letter",
-  margin: (left: 44.64pt, right: 59.04pt, top: 54.55pt, bottom: 51.84pt),
+  margin: (left: 51.84pt, right: 51.84pt, top: 54.55pt, bottom: 51.84pt),
   footer-descent: 47%,
   footer: context align(right, text(size: 7.97pt)[CV – Maswood – #counter(page).display("1 of 1", both: true)]),
 )
@@ -39,8 +39,8 @@ filters: [_cv-print.lua]
 #let section(label, entries, first: false) = block(
   width: 100%, above: if first { 30.7pt } else { 20pt }, below: 0pt,
   grid(
-    columns: (80.64pt, 1fr), column-gutter: 15.84pt,
-    align(right + top, par(justify: false, text(hyphenate: false, smallcaps(label)))),
+    columns: (74pt, 1fr), column-gutter: 8pt,
+    align(left + top, par(justify: false, text(hyphenate: false, smallcaps(label)))),
     if label == [References] or label == "References" {
       set par(spacing: 13pt)
       entries
