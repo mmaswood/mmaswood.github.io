@@ -18,10 +18,10 @@ filters: [_cv-layout.lua]
 // The optional date only appears on the first page.
 #let footer-date = none
 // Reduce the height to 90pt for less space between the links and Education.
-#let header-height = 99.792pt
+#let header-height = 90pt
 // Use one size for the address, contact links, dates, references and all CV entries.
 #let body-size = 9.963pt
-#let top-edge = 43pt
+#let top-edge = 51.3pt
 #let inside = 16pt
 #let dates = 65pt
 #let gap = 7pt
