@@ -32,13 +32,7 @@ about:
       href: "https://orcid.org/0000-0002-4651-0837"
       target: "_blank"
       rel: "noopener"
-
-    - icon: linkedin
-      text: LinkedIn
-      href: "https://www.linkedin.com/in/manzur-maswood/"
-      target: "_blank"
-      rel: "noopener"
-
+      
     - icon: file-earmark-pdf
       text: CV
       href: "/cv.html"
@@ -46,6 +40,12 @@ about:
     - icon: envelope
       text: Email
       href: "mailto:maswood@wisc.edu"
+      
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/manzur-maswood/"
+      target: "_blank"
+      rel: "noopener"
 ---
 
 
