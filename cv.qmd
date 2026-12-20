@@ -125,16 +125,16 @@ mobile.addEventListener('change', loadMobileCV);
 
 ## Education
 
-**Ph.D., Mass Communications**, University of Wisconsin–Madison, Madison, WI · In Progress
+**Ph.D.**, **Mass Communications**, **University of Wisconsin–Madison**, Madison, WI · In Progress
 
 *Doctoral Minor*: Quantitative Methods\
 *Committee*: Michael A. Xenos (chair), Sedona Chinn, Todd P. Newman, Daniel Bolt 
 
-**M.S., Journalism and Mass Communications**, University of Kansas, Lawrence, KS · 2023
+**M.S.**, **Journalism and Mass Communications**, **University of Kansas**, Lawrence, KS · 2023
 
-**M.A., English**, The People’s University of Bangladesh, Dhaka, Bangladesh · 2012
+**M.A.**, **English**, **The People’s University of Bangladesh**, Dhaka, Bangladesh · 2012
 
-**B.A. (Honors), English**, The People’s University of Bangladesh, Dhaka, Bangladesh · 2011
+**B.A. (Honors)**, **English**, **The People’s University of Bangladesh**, Dhaka, Bangladesh · 2011
 
 ## Research Interests
 
