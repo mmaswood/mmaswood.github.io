@@ -84,7 +84,7 @@ filters: [_cv-layout.lua]
     )
   },
 )
-#let degree(date, title, info) = row(date, title, info, 7.1pt)
+#let degree(date, title, info) = row(date, title, info, 10pt)
 #let project(date, title, info) = row(date, title, info, 15pt)
 #let award(date, title, info) = row(date, title, info, 9.2pt)
 #let dated(date, title, info) = row(date, title, info, row-space)
