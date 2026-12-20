@@ -6,76 +6,133 @@ format:
     font-paths: [_fonts]
     toc: false
     number-sections: false
-filters: [_cv-print.lua]
+filters: [_cv-layout.lua]
 ---
 
-<!-- Edit the entries in ../cv.qmd. This file controls the PDF. -->
+<!-- Edit entries in ../cv.qmd. This file controls the PDF layout. -->
 
 ```{=typst}
 #set document(title: "Manzur H. Maswood – Curriculum Vitae", author: "Manzur H. Maswood")
+
+// For a date at bottom left, replace none with [December 2026] and update it manually.
+// The optional date only appears on the first page.
+#let footer-date = none
+// Reduce the height to 90pt for less space between the links and Education.
+#let header-height = 99.792pt
+// Use one size for the address, contact links, dates, references and all CV entries.
+#let body-size = 9.963pt
+#let top-edge = 43pt
+#let inside = 16pt
+#let dates = 65pt
+#let gap = 7pt
+#let section-space = 21pt
+#let row-space = 8.4pt
+
 #set page(
   paper: "us-letter",
-  margin: (left: 51.84pt, right: 51.84pt, top: 54.55pt, bottom: 51.84pt),
-  footer-descent: 47%,
-  footer: context align(right, text(size: 7.97pt)[CV – Maswood – #counter(page).display("1 of 1", both: true)]),
-)
-#set text(size: 9.963pt, lang: "en", hyphenate: true)
-#set par(justify: true, leading: 6.5pt, spacing: 7.55pt)
-#show link: set text(fill: rgb("#0000ff"))
-
-// The reference uses one centered contact line per row and a full-width hairline.
-#let contact(name, ..lines) = {
-  let rows = lines.pos()
-  let contact-height = 88.7pt + (rows.len() - 4) * 12pt
-  block(width: 100%, height: contact-height, above: 0pt, below: 0pt)[
-    #place(top + center, dy: -2.6pt, text(size: 17.22pt, weight: "bold", name))
-    #for (i, row) in rows.enumerate() {
-      let dy = 17.75pt + 11.96pt * i + if i == rows.len() - 1 { 2.5pt } else { 0pt }
-      place(top + center, dy: dy, row)
+  margin: (x: 49pt, top: top-edge, bottom: 48pt),
+  footer-descent: 46%,
+  footer: context {
+    if footer-date != none and counter(page).get().first() == 1 {
+      place(top + left, text(size: 8.6pt)[Updated #footer-date])
     }
-    #place(bottom + left, line(length: 100%, stroke: 0.4pt))
-  ]
-}
-#let section(label, entries, first: false) = block(
-  width: 100%, above: if first { 30.7pt } else { 20pt }, below: 0pt,
-  grid(
-    columns: (74pt, 1fr), column-gutter: 8pt,
-    align(left + top, par(justify: false, text(hyphenate: false, smallcaps(label)))),
-    if label == [References] or label == "References" {
-      set par(spacing: 13pt)
-      entries
-    } else {
-      entries
-    },
-  ),
-)
-#let dated(title, date, ..rest) = block(
-  above: 9.55pt, below: 9.55pt, width: 100%, breakable: false,
-  {
-    set par(spacing: 0pt)
-    grid(columns: (1fr, auto), column-gutter: 8pt, align: (left + top, right + top),
-    title, text(size: 9.5pt, weight: "bold", hyphenate: false, date))
-    if rest.pos().len() > 0 {
-      v(5.1pt)
-      rest.pos().first()
-    }
+    align(right, text(size: 8.6pt)[Maswood #h(3pt) · #h(3pt) #counter(page).display("1 of 1", both: true)])
   },
 )
-#let citation(body) = block(
-  above: 9.55pt, below: 0pt, width: 100%, breakable: false,
-  par(hanging-indent: 11pt, body),
+#set text(font: "TeX Gyre Pagella", size: body-size, lang: "en", hyphenate: false)
+#set par(justify: false, leading: 5.85pt, spacing: 5pt)
+#show link: set text(fill: rgb("#0000cc"))
+
+// Center each line in the cv-contact block. Keep both links on one line.
+#let contact(name, ..lines) = {
+  let rows = lines.pos()
+  let height = header-height + (rows.len() - 4) * 11.96pt
+  block(width: 100%, height: height, above: 0pt, below: 0pt, breakable: false, {
+    set text(size: body-size)
+    show link: set text(fill: rgb("#0000ff"))
+    place(top + center, dy: 8.95pt, text(size: 17.22pt, weight: "bold", name))
+    for (i, line) in rows.enumerate() {
+      let offset = 29.3pt + i * 11.96pt + if i == rows.len() - 1 { 2.5pt } else { 0pt }
+      place(top + center, dy: offset, line)
+    }
+  })
+}
+
+// Capitalized headings and thin rules run between the two page margins.
+#show heading.where(level: 1): it => block(
+  width: 100%, above: section-space, below: 12pt,
+  sticky: true, breakable: false,
+  inset: (bottom: 5pt), stroke: (bottom: 0.46pt + rgb("#333333")),
+  text(size: 11.25pt, weight: "bold", upper(it.body)),
 )
-// External-link mark, drawn so it needs no icon font.
-#let article-mark = box(width: 9pt, height: 6.9pt, baseline: 0pt, {
-  let ink = 1pt + rgb("#8b1a1a")
-  place(top + left, line(start: (1pt, 2pt), end: (4pt, 2pt), stroke: ink))
-  place(top + left, line(start: (1pt, 2pt), end: (1pt, 8pt), stroke: ink))
-  place(top + left, line(start: (1pt, 8pt), end: (7pt, 8pt), stroke: ink))
-  place(top + left, line(start: (7pt, 8pt), end: (7pt, 5pt), stroke: ink))
-  place(top + left, line(start: (3.5pt, 5.5pt), end: (8pt, 1pt), stroke: ink))
-  place(top + left, line(start: (4.8pt, 1pt), end: (8pt, 1pt), stroke: ink))
-  place(top + left, line(start: (8pt, 1pt), end: (8pt, 4.2pt), stroke: ink))
-})
+#let section(label) = heading(level: 1, numbering: none, label)
+#let subhead(label) = block(
+  inset: (left: inside), above: 0pt, below: 6pt,
+  sticky: true, emph(label),
+)
+
+// The same start positions apply to education, funding, jobs and awards.
+#let row(date, title, info, space) = block(
+  width: 100%, above: space, below: 0pt, breakable: false,
+  inset: (left: inside), {
+    set par(leading: 5.65pt)
+    grid(
+      columns: (dates, 1fr), column-gutter: gap,
+      align: (left + top, left + top),
+      date,
+      if info == [] { title } else { [#title \ #info] },
+    )
+  },
+)
+#let degree(date, title, info) = row(date, title, info, 7.1pt)
+#let project(date, title, info) = row(date, title, info, 15pt)
+#let award(date, title, info) = row(date, title, info, 9.2pt)
+#let dated(date, title, info) = row(date, title, info, row-space)
+
+// Repeat the label when an entry begins a new teaching page.
+#let teaching(date, title, info) = block(
+  breakable: false, width: 100%, above: row-space, below: 0pt,
+  context {
+    if here().position().y < top-edge + 1pt {
+      block(width: 100%, above: 0pt, below: 12pt,
+        inset: (bottom: 5pt), stroke: (bottom: 0.46pt + rgb("#333333")),
+        [#text(size: 11.25pt, weight: "bold")[TEACHING EXPERIENCE] #emph[(continued)]],
+      )
+    }
+    row(date, title, info, 0pt)
+  },
+)
+
+// Use the three categories and the terms separated by semicolons in cv.qmd.
+#let interests(broad, topics, methods) = block(
+  width: 100%, above: 0pt, below: 0pt, breakable: false,
+  inset: (left: inside), {
+    set par(leading: 6.2pt)
+    grid(columns: (123pt, 182pt, 1fr), column-gutter: 17pt, broad, topics, methods)
+  },
+)
+#let disstitle(body) = block(width: 100%, inset: (left: inside), sticky: true, above: 0pt, below: 6pt, body)
+#let prose(body) = block(width: 100%, inset: (left: inside), above: 6pt, below: 0pt, breakable: false, body)
+#let article(body) = block(width: 100%, inset: (left: inside), above: 10pt, below: 0pt, breakable: false, par(hanging-indent: 13pt, body))
+#let citation(body) = block(
+  width: 100%, inset: (left: inside), above: 10pt, below: 0pt, breakable: false,
+  par(hanging-indent: 13pt, body),
+)
+#let conference(body) = block(
+  width: 100%, inset: (left: inside), above: 8pt, below: 0pt, breakable: false,
+  par(leading: 5.35pt, hanging-indent: 13pt, body),
+)
+#let teachingareas(a, b, c) = block(
+  width: 100%, inset: (left: inside), above: 0pt, below: 0pt, breakable: false, {
+    set par(leading: 6.2pt)
+    grid(columns: (123pt, 210pt, 1fr), column-gutter: 17pt, a, b, c)
+  },
+)
+#let manuscript(body) = block(
+  width: 100%, inset: (left: inside), above: 15pt, below: 0pt, breakable: false,
+  par(hanging-indent: 13pt, body),
+)
+#let person(body) = block(width: 100%, inset: (left: inside), above: 14pt, below: 0pt, breakable: false, body)
 ```
 
 {{< include ../cv.qmd >}}
