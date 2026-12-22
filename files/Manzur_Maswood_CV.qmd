@@ -107,10 +107,17 @@ filters: [_cv-layout.lua]
 #let interests(broad, topics, methods) = block(
   width: 100%, above: 0pt, below: 0pt, breakable: false,
   inset: (left: inside), {
-    set par(leading: 6.2pt)
-    grid(columns: (123pt, 182pt, 1fr), column-gutter: 17pt, broad, topics, methods)
+    set text(size: 10pt)
+    set par(leading: 7.6pt)
+    show emph: it => box(inset: (bottom: 2pt), it)
+    grid(
+      columns: (120pt, 196pt, 1fr),
+      column-gutter: 12pt,
+      broad, topics, methods
+    )
   },
 )
+
 #let disstitle(body) = block(width: 100%, inset: (left: inside), sticky: true, above: 0pt, below: 6pt, body)
 #let prose(body) = block(width: 100%, inset: (left: inside), above: 6pt, below: 0pt, breakable: false, body)
 #let article(body) = block(width: 100%, inset: (left: inside), above: 10pt, below: 0pt, breakable: false, par(hanging-indent: 13pt, body))
