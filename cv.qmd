@@ -125,7 +125,7 @@ mobile.addEventListener('change', loadMobileCV);
 
 ## Education
 
-**Ph.D.**, **Mass Communications**, **University of Wisconsin–Madison**, Madison, WI · In Progress
+**Ph.D.**, **Mass Communications**, **University of Wisconsin–Madison**, Madison, WI · 2023–
 
 *Doctoral Minor*: Quantitative Methods\
 *Committee*: Michael A. Xenos (chair), Sedona Chinn, Todd P. Newman, Daniel Bolt 
